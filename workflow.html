@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Workflow & Dokumentation · Meldewesen-Monitoring Cockpit</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    ================================================================
+    INTERNES ARBEITSMITTEL – NICHT FÜR VERBREITUNG
+    S Rating und Risikosysteme GmbH
+    Stand: Mai 2026
+    ================================================================
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+  <style>
+    /* ── Overrides ── */
+    body { line-height: 1.6; }
+    h1 { font-size: 34px; }
+    h3 { font-size: 16px; }
+    /* ── HEADER ── */
+    .btn-back {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 7px 16px;
+      background: var(--color-surface); border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      font-family: var(--font-rg); font-size: 13px; color: var(--color-text);
+      cursor: pointer; text-decoration: none;
+    }
+    .btn-back:hover { background: var(--color-border); text-decoration: none; }
+
+    /* ── PAGE HERO ── */
+    .page-hero {
+      background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+      color: #fff;
+      padding: 48px 48px 40px;
+    }
+    .page-hero .hero-inner { max-width: var(--max-w); margin: 0 auto; }
+    .page-hero h1 { color: #fff; margin-bottom: 10px; }
+    .page-hero p  { color: #ccc; font-size: 16px; max-width: 640px; margin: 0; }
+    .hero-tag {
+      display: inline-block;
+      background: var(--color-primary);
+      color: #fff;
+      font-size: 11px;
+      font-family: var(--font-md);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 2px;
+      margin-bottom: 16px;
+    }
+
+    /* ── PAGE WRAP ── */
+    .page-wrap { max-width: var(--max-w); margin: 0 auto; padding: 48px 48px 64px; }
+
+    /* ── SECTION DIVIDER ── */
+    .section-divider {
+      display: flex; align-items: center; gap: 16px;
+      margin: 56px 0 32px;
+    }
+    .section-divider-badge {
+      flex: 0 0 auto;
+      background: var(--color-primary);
+      color: #fff;
+      font-family: var(--font-md);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 12px;
+      border-radius: 2px;
+    }
+    .section-divider-badge.blue { background: var(--color-info); }
+    .section-divider h2 { margin: 0; font-size: 24px; }
+    .section-divider-line { flex: 1; height: 1px; background: var(--color-border); }
+
+    /* ── OVERVIEW FLOW DIAGRAM ── */
+    .flow-wrap {
+      background: var(--color-surface-2);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 36px 32px;
+      margin-bottom: 40px;
+    }
+    .flow-wrap h3 {
+      text-align: center; color: var(--color-muted);
+      font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em;
+      margin-bottom: 28px;
+    }
+    .flow-diagram {
+      display: flex; align-items: stretch; justify-content: center; gap: 0;
+      flex-wrap: nowrap;
+    }
+    .flow-node {
+      flex: 1; min-width: 0;
+      display: flex; flex-direction: column; align-items: center;
+      text-align: center;
+    }
+    .flow-box {
+      width: 100%; padding: 18px 12px 14px;
+      background: #fff;
+      border: 2px solid var(--color-border);
+      border-radius: var(--radius);
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      min-height: 120px; justify-content: center;
+      transition: border-color 0.15s;
+    }
+    .flow-box.accent  { border-color: var(--color-primary); background: #fff8f8; }
+    .flow-box.accent2 { border-color: var(--color-info);    background: #f0f5ff; }
+    .flow-box.accent3 { border-color: var(--color-success); background: #f0f7f0; }
+    .flow-box.accent4 { border-color: var(--color-warning); background: #fff7f0; }
+
+    .flow-icon { font-size: 28px; line-height: 1; }
+    .flow-label {
+      font-family: var(--font-md); font-size: 14px; line-height: 18px;
+    }
+    .flow-sub {
+      font-size: 12px; color: var(--color-muted); line-height: 16px;
+    }
+    .flow-arrow {
+      flex: 0 0 32px; display: flex; align-items: center; justify-content: center;
+      font-size: 22px; color: var(--color-muted);
+      padding-top: 0;
+      align-self: center;
+    }
+    .flow-step-label {
+      margin-top: 8px;
+      font-size: 11px; color: var(--color-muted);
+      font-family: var(--font-rg);
+    }
+
+    /* ── SOURCE CHIPS ── */
+    .source-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .source-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 12px;
+      background: #fff; border: 1px solid var(--color-border);
+      border-radius: 20px;
+      font-size: 12px; font-family: var(--font-rg);
+    }
+    .source-chip .dot {
+      width: 8px; height: 8px; border-radius: 50%; flex: 0 0 auto;
+    }
+    .dot-eba      { background: #1565C0; }
+    .dot-bafin    { background: #EE0000; }
+    .dot-buba     { background: #E65100; }
+    .dot-ezb      { background: #2E7D32; }
+    .dot-eurlex   { background: #6A1B9A; }
+
+    /* ── TAB CARDS (Cockpit tabs overview) ── */
+    .tab-cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 8px; }
+    .tab-card {
+      background: var(--color-surface-2);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 18px 14px 14px;
+      display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+    }
+    .tab-card-icon { font-size: 22px; }
+    .tab-card-name { font-family: var(--font-md); font-size: 14px; }
+    .tab-card-desc { font-size: 12px; color: var(--color-muted); line-height: 16px; }
+
+    /* ── FILTER EXPLAINER ── */
+    .filter-row {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px;
+    }
+    .filter-box {
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      background: var(--color-surface-2);
+    }
+    .filter-box-label { font-family: var(--font-md); font-size: 13px; margin-bottom: 6px; }
+    .filter-options { display: flex; flex-wrap: wrap; gap: 4px; }
+    .filter-chip {
+      display: inline-block;
+      background: #fff;
+      border: 1px solid var(--color-border);
+      border-radius: 3px;
+      font-size: 11px; font-family: var(--font-rg);
+      padding: 2px 8px;
+      color: var(--color-muted);
+    }
+    .filter-chip.active {
+      background: #1a1a1a; color: #fff; border-color: #1a1a1a;
+    }
+
+    /* ── DATA LOAD BOX ── */
+    .load-methods { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px; }
+    .load-method {
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      background: #fff;
+    }
+    .load-method-title {
+      font-family: var(--font-md); font-size: 14px; margin-bottom: 6px;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .load-method p { font-size: 13px; color: var(--color-muted); margin: 0; }
+
+    /* ── STEP LIST (Redaktionsworkflow) ── */
+    .step-list { display: flex; flex-direction: column; gap: 0; margin-top: 8px; }
+    .step-item {
+      display: flex; gap: 20px; align-items: flex-start;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--color-border);
+    }
+    .step-item:last-child { border-bottom: none; }
+    .step-num {
+      flex: 0 0 36px; height: 36px;
+      background: var(--color-primary); color: #fff;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-md); font-size: 15px;
+      margin-top: 2px;
+    }
+    .step-num.blue   { background: var(--color-info); }
+    .step-num.green  { background: var(--color-success); }
+    .step-num.orange { background: var(--color-warning); }
+    .step-body { flex: 1; }
+    .step-title { font-family: var(--font-md); font-size: 15px; margin-bottom: 4px; }
+    .step-desc  { font-size: 14px; color: #333; margin: 0; }
+    .step-hint  {
+      margin-top: 8px;
+      padding: 8px 12px;
+      background: var(--color-surface-2);
+      border-left: 3px solid var(--color-border);
+      font-size: 12px; color: var(--color-muted);
+      border-radius: 0 var(--radius) var(--radius) 0;
+    }
+    .step-tag {
+      display: inline-block;
+      font-size: 11px; font-family: var(--font-rg);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: 3px; padding: 2px 8px;
+      margin-top: 6px; margin-right: 4px;
+    }
+
+    /* ── RECHERCHE QUELLEN ── */
+    .source-steps { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 8px; }
+    .source-step {
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      background: #fff;
+      display: flex; gap: 14px; align-items: flex-start;
+    }
+    .source-step-num {
+      flex: 0 0 28px; height: 28px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-md); font-size: 12px; color: #fff;
+      margin-top: 2px;
+    }
+    .source-step-body { flex: 1; }
+    .source-step-title { font-family: var(--font-md); font-size: 14px; margin-bottom: 4px; }
+    .source-step-desc  { font-size: 13px; color: var(--color-muted); margin: 0; }
+    .source-step-url   { font-size: 11px; color: var(--color-info); margin-top: 4px; word-break: break-all; }
+
+    /* ── FILE TABLE ── */
+    .file-table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    .file-table th {
+      text-align: left; padding: 10px 14px;
+      background: var(--color-surface);
+      font-family: var(--font-md); font-size: 13px;
+      border-bottom: 2px solid var(--color-border);
+    }
+    .file-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--color-border);
+      font-size: 13px; vertical-align: top;
+    }
+    .file-table tr:last-child td { border-bottom: none; }
+    .file-name {
+      font-family: monospace; font-size: 13px;
+      background: var(--color-surface-2);
+      border: 1px solid var(--color-border);
+      border-radius: 3px; padding: 2px 7px;
+      white-space: nowrap;
+    }
+
+    /* ── INFO BOX ── */
+    .info-box {
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      background: var(--color-surface-2);
+      margin-top: 20px;
+    }
+    .info-box.red    { border-left: 4px solid var(--color-primary);  background: #fff8f8; }
+    .info-box.blue   { border-left: 4px solid var(--color-info);     background: #f0f5ff; }
+    .info-box.green  { border-left: 4px solid var(--color-success);  background: #f0f7f0; }
+    .info-box p { margin: 0; font-size: 14px; color: #333; }
+    .info-box-title { font-family: var(--font-md); font-size: 13px; margin-bottom: 4px; }
+
+    /* ── INTRO CARD ── */
+    .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 36px; }
+    .intro-card {
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 24px;
+      background: #fff;
+    }
+    .intro-card-header {
+      display: flex; align-items: center; gap: 12px; margin-bottom: 12px;
+    }
+    .intro-card-icon {
+      width: 44px; height: 44px; border-radius: var(--radius);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; flex: 0 0 auto;
+    }
+    .icon-red   { background: #fff0f0; }
+    .icon-blue  { background: #f0f5ff; }
+    .intro-card-title { font-family: var(--font-md); font-size: 17px; margin: 0; }
+    .intro-card-subtitle { font-size: 13px; color: var(--color-muted); margin: 0; }
+    .intro-card p { font-size: 14px; color: #333; margin: 0; }
+
+    /* ── INTERVAL BADGE ── */
+    .interval-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 12px;
+      background: var(--color-success); color: #fff;
+      border-radius: 20px;
+      font-size: 12px; font-family: var(--font-md);
+    }
+
+    /* ── DOC VIEWER ── */
+    .doc-section { margin-top: 56px; }
+    .doc-panel {
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+    .doc-panel-header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 20px;
+      background: var(--color-surface-2);
+      cursor: pointer;
+      user-select: none;
+      gap: 12px;
+    }
+    .doc-panel-header:hover { background: var(--color-surface); }
+    .doc-panel-header-left { display: flex; align-items: center; gap: 12px; }
+    .doc-panel-filename {
+      font-family: monospace; font-size: 13px;
+      background: #fff; border: 1px solid var(--color-border);
+      border-radius: 3px; padding: 2px 8px;
+    }
+    .doc-panel-title { font-family: var(--font-md); font-size: 15px; }
+    .doc-panel-meta  { font-size: 12px; color: var(--color-muted); }
+    .doc-panel-toggle {
+      flex: 0 0 auto;
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      background: #fff; border: 1px solid var(--color-border);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px;
+      transition: transform 0.2s;
+    }
+    .doc-panel.open .doc-panel-toggle { transform: rotate(180deg); }
+    .doc-panel-body {
+      display: none;
+      padding: 28px 32px 32px;
+      background: #fff;
+      border-top: 1px solid var(--color-border);
+    }
+    .doc-panel.open .doc-panel-body { display: block; }
+
+    /* Markdown render styles */
+    .md-content { font-family: var(--font-sans); font-size: 14px; line-height: 1.65; color: #222; }
+    .md-content h1 { font-family: var(--font-head); font-size: 26px; margin: 0 0 16px; border-bottom: 2px solid var(--color-border); padding-bottom: 10px; }
+    .md-content h2 { font-family: var(--font-md); font-size: 18px; margin: 32px 0 10px; border-bottom: 1px solid var(--color-border); padding-bottom: 6px; }
+    .md-content h3 { font-family: var(--font-md); font-size: 15px; margin: 24px 0 8px; }
+    .md-content h4 { font-family: var(--font-md); font-size: 14px; margin: 16px 0 6px; }
+    .md-content p  { margin: 0 0 12px; }
+    .md-content ul, .md-content ol { padding-left: 22px; margin: 0 0 12px; }
+    .md-content li { margin-bottom: 4px; }
+    .md-content code {
+      font-family: monospace; font-size: 12px;
+      background: var(--color-surface-2);
+      border: 1px solid var(--color-border);
+      border-radius: 3px; padding: 1px 5px;
+    }
+    .md-content pre {
+      background: #f6f6f6; border: 1px solid var(--color-border);
+      border-radius: var(--radius); padding: 14px 16px;
+      overflow-x: auto; margin: 0 0 14px;
+    }
+    .md-content pre code {
+      background: none; border: none; padding: 0;
+      font-size: 12px; line-height: 1.55;
+    }
+    .md-content table {
+      border-collapse: collapse; width: 100%; margin: 0 0 16px; font-size: 13px;
+    }
+    .md-content th {
+      background: var(--color-surface); font-family: var(--font-md);
+      text-align: left; padding: 8px 12px;
+      border: 1px solid var(--color-border);
+    }
+    .md-content td {
+      padding: 7px 12px; border: 1px solid var(--color-border);
+      vertical-align: top;
+    }
+    .md-content tr:nth-child(even) td { background: var(--color-surface-2); }
+    .md-content blockquote {
+      border-left: 3px solid var(--color-primary);
+      margin: 0 0 12px; padding: 8px 16px;
+      background: #fff8f8; color: #444;
+    }
+    .md-content hr { border: none; border-top: 1px solid var(--color-border); margin: 24px 0; }
+    .md-content a { color: var(--color-info); }
+
+    .doc-loading {
+      display: flex; align-items: center; gap: 10px;
+      color: var(--color-muted); font-size: 14px; padding: 12px 0;
+    }
+    .doc-loading-spinner {
+      width: 18px; height: 18px; border-radius: 50%;
+      border: 2px solid var(--color-border);
+      border-top-color: var(--color-primary);
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .doc-error {
+      display: flex; align-items: flex-start; gap: 10px;
+      background: #fff8f8; border: 1px solid #ffcccc;
+      border-radius: var(--radius); padding: 14px 16px;
+      font-size: 13px; color: #c00;
+    }
+    .doc-error-hint { font-size: 12px; color: var(--color-muted); margin-top: 4px; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .site-header { padding: 0 20px; }
+      .page-hero   { padding: 32px 20px; }
+      .page-wrap   { padding: 32px 20px 48px; }
+      .tab-cards   { grid-template-columns: repeat(2, 1fr); }
+      .filter-row  { grid-template-columns: 1fr; }
+      .source-steps{ grid-template-columns: 1fr; }
+      .intro-grid  { grid-template-columns: 1fr; }
+      .load-methods{ grid-template-columns: 1fr; }
+      .flow-diagram{ flex-direction: column; align-items: center; }
+      .flow-arrow  { transform: rotate(90deg); }
+      .site-footer { flex-direction: column; gap: 12px; text-align: center; }
+      .footer-links{ justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════════
+     HEADER
+═══════════════════════════════════════════════════════════════ -->
+<header class="site-header">
+  <a href="#" class="brand-logo">S Rating und Risikosysteme GmbH</a>
+  <div class="header-center">Meldewesen-Monitoring Cockpit</div>
+  <div class="header-right">
+    <a href="index.html" class="btn-back">← Zum Cockpit</a>
+  </div>
+</header>
+
+<!-- ══════════════════════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════════════════════ -->
+<div class="page-hero">
+  <div class="hero-inner">
+    <div class="hero-tag">Dokumentation &amp; Workflow</div>
+    <h1>Wie funktioniert das Cockpit?</h1>
+    <p>Diese Seite erklärt auf einen Blick, wie das Meldewesen-Monitoring Cockpit genutzt wird und wie die regulatorischen Inhalte gepflegt und aktuell gehalten werden.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════
+     PAGE CONTENT
+═══════════════════════════════════════════════════════════════ -->
+<div class="page-wrap">
+
+  <!-- ── ZWEI PERSPEKTIVEN ── -->
+  <div class="intro-grid">
+    <div class="intro-card">
+      <div class="intro-card-header">
+        <div class="intro-card-icon icon-red">📊</div>
+        <div>
+          <div class="intro-card-title">Cockpit nutzen</div>
+          <div class="intro-card-subtitle">Für Führungsebene &amp; Fachteams</div>
+        </div>
+      </div>
+      <p>Das Cockpit ist ein browserbasiertes Werkzeug zur Überwachung aufsichtlicher Anforderungen. Es zeigt aktuelle Veröffentlichungen, Fristen und EBA Q&amp;As – gefiltert nach Institutstyp, Rechnungslegungsstandard und Kreditrisikoansatz.</p>
+    </div>
+    <div class="intro-card">
+      <div class="intro-card-header">
+        <div class="intro-card-icon icon-blue">🔧</div>
+        <div>
+          <div class="intro-card-title">Inhalte pflegen</div>
+          <div class="intro-card-subtitle">Für Redakteure &amp; Datenadministration</div>
+        </div>
+      </div>
+      <p>Die Datenbasis wird monatlich durch einen strukturierten Recherche-Prozess aktualisiert. Neue Einträge werden über ein Review-Tool geprüft und freigegeben, bevor sie im Cockpit erscheinen.</p>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       GESAMTÜBERBLICK: PROZESSFLUSS
+  ═══════════════════════════════════════════════════════════════ -->
+  <div class="section-divider">
+    <h2>Gesamtprozess im Überblick</h2>
+    <div class="section-divider-line"></div>
+  </div>
+
+  <div class="flow-wrap">
+    <h3>Vom Regulierer bis zur Anzeige im Cockpit</h3>
+    <div class="flow-diagram">
+
+      <div class="flow-node">
+        <div class="flow-box accent">
+          <div class="flow-icon">🏛️</div>
+          <div class="flow-label">Regulatorische<br>Quellen</div>
+          <div class="flow-sub">EBA · BaFin · Bundesbank<br>EZB · EUR-Lex</div>
+        </div>
+        <div class="flow-step-label">5 Quellen</div>
+      </div>
+
+      <div class="flow-arrow">→</div>
+
+      <div class="flow-node">
+        <div class="flow-box accent2">
+          <div class="flow-icon">🔍</div>
+          <div class="flow-label">Recherche</div>
+          <div class="flow-sub">Neue Inhalte identifizieren<br>→ <code style="font-size:11px">vorschlaege.json</code></div>
+        </div>
+        <div class="flow-step-label">monatlich · automatisiert</div>
+      </div>
+
+      <div class="flow-arrow">→</div>
+
+      <div class="flow-node">
+        <div class="flow-box accent4">
+          <div class="flow-icon">✅</div>
+          <div class="flow-label">Redaktionelles<br>Review</div>
+          <div class="flow-sub">Prüfen · Annehmen · Ablehnen<br>→ <code style="font-size:11px">daten.json</code></div>
+        </div>
+        <div class="flow-step-label">update_tool.html</div>
+      </div>
+
+      <div class="flow-arrow">→</div>
+
+      <div class="flow-node">
+        <div class="flow-box accent3">
+          <div class="flow-icon">📊</div>
+          <div class="flow-label">Cockpit</div>
+          <div class="flow-sub">Anzeige · Filter · Export<br>Führungsebene &amp; Fachteam</div>
+        </div>
+        <div class="flow-step-label">index.html</div>
+      </div>
+
+    </div>
+
+    <!-- Quellenübersicht -->
+    <div style="margin-top: 24px; border-top: 1px solid var(--color-border); padding-top: 20px;">
+      <div style="font-size:12px; color: var(--color-muted); font-family: var(--font-rg); margin-bottom: 10px;">Überwachte Quellen:</div>
+      <div class="source-chips">
+        <div class="source-chip"><span class="dot dot-eba"></span>EBA – Publications &amp; Reporting Frameworks &amp; Q&amp;A</div>
+        <div class="source-chip"><span class="dot dot-bafin"></span>BaFin – Rundschreiben, Konsultationen, Aufsichtsmitteilungen</div>
+        <div class="source-chip"><span class="dot dot-buba"></span>Bundesbank – Europäisches &amp; Nationales Meldewesen, AnaCredit, WIFSta</div>
+        <div class="source-chip"><span class="dot dot-ezb"></span>EZB – IReF (Integrated Reporting Framework)</div>
+        <div class="source-chip"><span class="dot dot-eurlex"></span>EUR-Lex – EU-Amtsblatt (OJ L), CELEX-Tracking</div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════════════════════════════════
+       BEREICH A: COCKPIT NUTZEN
+  ═══════════════════════════════════════════════════════════════ -->
+  <div class="section-divider">
+    <div class="section-divider-badge">A</div>
+    <h2>Cockpit nutzen</h2>
+    <div class="section-divider-line"></div>
+  </div>
+
+  <!-- Daten laden -->
+  <h3 style="margin-bottom: 12px;">Schritt 1 – Daten laden</h3>
+  <p style="color:#333; font-size:14px; margin-bottom:4px;">Beim Start zeigt das Cockpit einen Lade-Dialog. Die Datenbasis (<code>daten.json</code>) kann auf zwei Wegen geladen werden:</p>
+  <div class="load-methods">
+    <div class="load-method">
+      <div class="load-method-title">📂 Datei auswählen / Drag &amp; Drop</div>
+      <p>Die aktuelle <code>daten.json</code> aus dem Projektordner per Dateiauswahl oder Drag &amp; Drop in das Cockpit ziehen. Dies funktioniert immer, auch ohne lokalen Webserver.</p>
+    </div>
+    <div class="load-method">
+      <div class="load-method-title">⚡ Demo-Modus</div>
+      <p>Automatischer Ladeversuch aus demselben Ordner. Erfordert einen lokalen Webserver oder direkten Dateizugriff. Für schnellen Start ohne manuelle Auswahl.</p>
+    </div>
+  </div>
+
+  <!-- Globale Filter -->
+  <h3 style="margin: 24px 0 12px;">Schritt 2 – Ansicht filtern</h3>
+  <p style="color:#333; font-size:14px; margin-bottom:4px;">Die Filterleiste gilt für <strong>alle Tabs gleichzeitig</strong> und schränkt die angezeigten Inhalte auf die relevante Institutsgruppe ein:</p>
+  <div class="filter-row">
+    <div class="filter-box">
+      <div class="filter-box-label">Institut</div>
+      <div class="filter-options">
+        <span class="filter-chip active">Alle</span>
+        <span class="filter-chip">SI</span>
+        <span class="filter-chip">LSI</span>
+        <span class="filter-chip">SNCI</span>
+        <span class="filter-chip">Klein</span>
+      </div>
+      <p style="font-size:12px; color:var(--color-muted); margin:8px 0 0;">Blendet Inhalte aus, die den gewählten Institutstyp nicht betreffen</p>
+    </div>
+    <div class="filter-box">
+      <div class="filter-box-label">Rechnungslegung</div>
+      <div class="filter-options">
+        <span class="filter-chip active">Alle</span>
+        <span class="filter-chip">IFRS</span>
+        <span class="filter-chip">HGB</span>
+      </div>
+      <p style="font-size:12px; color:var(--color-muted); margin:8px 0 0;">Filtert nach angewandtem Rechnungslegungsstandard</p>
+    </div>
+    <div class="filter-box">
+      <div class="filter-box-label">Kreditrisikoansatz</div>
+      <div class="filter-options">
+        <span class="filter-chip active">Alle</span>
+        <span class="filter-chip">IRBA</span>
+        <span class="filter-chip">KSA</span>
+      </div>
+      <p style="font-size:12px; color:var(--color-muted); margin:8px 0 0;">Filtert nach internem oder Standardansatz</p>
+    </div>
+  </div>
+
+  <!-- Tabs Übersicht -->
+  <h3 style="margin: 28px 0 12px;">Schritt 3 – Tabs erkunden</h3>
+  <p style="color:#333; font-size:14px; margin-bottom:12px;">Das Cockpit ist in fünf thematische Tabs gegliedert:</p>
+  <div class="tab-cards">
+    <div class="tab-card">
+      <div class="tab-card-icon">🏠</div>
+      <div class="tab-card-name">Übersicht</div>
+      <div class="tab-card-desc">KPI-Kacheln, kritische Fristen, neue Veröffentlichungen und offene EBA Q&amp;As auf einen Blick</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-card-icon">📋</div>
+      <div class="tab-card-name">EBA Framework</div>
+      <div class="tab-card-desc">DPM-Versionskacheln mit Status, Anwendungsdaten, Neuerungen und Implementierungs-Timeline</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-card-icon">📁</div>
+      <div class="tab-card-name">Meldebereiche</div>
+      <div class="tab-card-desc">Vollständige Publikationsliste gefiltert nach Bereich, Quelle und Status – mit Detailansicht</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-card-icon">📅</div>
+      <div class="tab-card-name">Fristen</div>
+      <div class="tab-card-desc">Alle Termine mit Countdown und Dringlichkeit – als Liste oder Zeitplan-Ansicht</div>
+    </div>
+    <div class="tab-card">
+      <div class="tab-card-icon">❓</div>
+      <div class="tab-card-name">EBA Q&amp;A</div>
+      <div class="tab-card-desc">Beantwortete und offene Q&amp;As der EBA Single Rulebook Datenbank mit Volltextsuche</div>
+    </div>
+  </div>
+
+  <div class="info-box green" style="margin-top: 24px;">
+    <div class="info-box-title">💡 Hinweis: Dringlichkeit wird automatisch berechnet</div>
+    <p>Countdowns und Dringlichkeitsstufen (Kritisch / Wichtig / Geplant / Strategisch) werden immer relativ zum aktuellen Tagesdatum berechnet – es gibt keine fest einprogrammierten Daten. Fristen innerhalb von 90 Tagen erscheinen rot markiert.</p>
+  </div>
+
+
+  <!-- ══════════════════════════════════════════════════════════════
+       BEREICH B: INHALTE PFLEGEN
+  ═══════════════════════════════════════════════════════════════ -->
+  <div class="section-divider">
+    <div class="section-divider-badge blue">B</div>
+    <h2>Inhalte pflegen</h2>
+    <div class="section-divider-line"></div>
+  </div>
+
+  <!-- B1: Recherche -->
+  <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px; flex-wrap:wrap;">
+    <h3 style="margin:0;">B.1 – Recherche: Neue regulatorische Inhalte identifizieren</h3>
+    <div class="interval-badge">🔄 Empfohlen: monatlich</div>
+  </div>
+  <p style="color:#333; font-size:14px; margin-bottom:16px;">
+    Claude durchsucht systematisch sechs Quellengruppen nach neuen Veröffentlichungen und erstellt daraus eine strukturierte Datei (<code>vorschlaege.json</code>). Jeder Durchlauf prüft ausschließlich Inhalte, die seit dem letzten Recherche-Datum neu erschienen sind.
+  </p>
+
+  <div class="source-steps">
+
+    <div class="source-step">
+      <div class="source-step-num" style="background: var(--color-info);">1</div>
+      <div class="source-step-body">
+        <div class="source-step-title">EBA – Publikationen</div>
+        <div class="source-step-desc">19 thematische Kategorien werden auf neue Konsultationen, Final Rules, ITS und RTS geprüft. Gefundene Fristen werden als separate Einträge erfasst.</div>
+        <div class="source-step-url">eba.europa.eu/publications-and-media/publications</div>
+      </div>
+    </div>
+
+    <div class="source-step">
+      <div class="source-step-num" style="background: var(--color-info);">2</div>
+      <div class="source-step-body">
+        <div class="source-step-title">EBA – Reporting Framework / DPM</div>
+        <div class="source-step-desc">Neue DPM-Versionen (Data Point Model) werden erkannt und vollständig erfasst. Teilupdates (Validierungsregeln, Format-Änderungen) werden als Publikationen aufgenommen.</div>
+        <div class="source-step-url">eba.europa.eu/risk-analysis-and-data/reporting-frameworks</div>
+      </div>
+    </div>
+
+    <div class="source-step">
+      <div class="source-step-num" style="background: var(--color-info);">3</div>
+      <div class="source-step-body">
+        <div class="source-step-title">EBA – Single Rulebook Q&amp;A</div>
+        <div class="source-step-desc">Neu beantwortete Q&amp;As aus über 30 Themen-Kategorien werden einzeln erfasst. Jeder Eintrag erhält eine Kurzzusammenfassung von Frage und EBA-Antwort.</div>
+        <div class="source-step-url">eba.europa.eu/single-rule-book-qa/all</div>
+      </div>
+    </div>
+
+    <div class="source-step">
+      <div class="source-step-num" style="background: var(--color-primary);">4</div>
+      <div class="source-step-body">
+        <div class="source-step-title">BaFin</div>
+        <div class="source-step-desc">Fünf Bereiche werden überwacht: Rundschreiben, Konsultationen (mit Fristen!), Auslegungsentscheidungen, Makroprudenzielle Maßnahmen und Aufsichtsmitteilungen.</div>
+        <div class="source-step-url">bafin.de/unternehmen-maerkte</div>
+      </div>
+    </div>
+
+    <div class="source-step">
+      <div class="source-step-num" style="background: var(--color-warning);">5</div>
+      <div class="source-step-body">
+        <div class="source-step-title">Bundesbank &amp; EZB</div>
+        <div class="source-step-desc">Europäisches und nationales Meldewesen, AnaCredit-Rundschreiben, WIFSta sowie IReF-Updates der EZB werden geprüft.</div>
+        <div class="source-step-url">bundesbank.de · ecb.europa.eu</div>
+      </div>
+    </div>
+
+    <div class="source-step">
+      <div class="source-step-num" style="background: var(--color-purple);">6</div>
+      <div class="source-step-body">
+        <div class="source-step-title">EUR-Lex – EU-Amtsblatt</div>
+        <div class="source-step-desc">10 Basisverordnungen (CRR3, CRD6, BRRD, DORA, AnaCredit u. a.) werden auf neue „Geändert durch"-Einträge geprüft. Ergänzend wird das OJ L auf neue eigenständige Rechtsakte gescannt.</div>
+        <div class="source-step-url">eur-lex.europa.eu</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="info-box blue" style="margin-top: 20px;">
+    <div class="info-box-title">📄 Ausgabe der Recherche</div>
+    <p>Alle gefundenen Inhalte werden in einer Datei <code>vorschlaege.json</code> im Projektordner abgelegt. Diese Datei enthält neue Publikationen, Fristen, EBA Q&amp;As und DPM-Versionen – noch ohne Freigabe, zur manuellen Prüfung.</p>
+  </div>
+
+  <!-- B2: Review-Prozess -->
+  <h3 style="margin: 36px 0 14px;">B.2 – Redaktionelles Review: Vorschläge prüfen &amp; freigeben</h3>
+  <p style="color:#333; font-size:14px; margin-bottom:4px;">
+    Das Update-Tool (<code>update_tool.html</code>) führt den Redakteur Schritt für Schritt durch den Review-Prozess. Kein Programmieren erforderlich – alles läuft im Browser.
+  </p>
+
+  <div class="step-list">
+
+    <div class="step-item">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <div class="step-title">Dateien laden</div>
+        <div class="step-desc">Im Update-Tool zunächst die bestehende <code>daten.json</code> (aktueller Bestand) und die neue <code>vorschlaege.json</code> (Recherche-Ergebnisse) separat auswählen.</div>
+        <div class="step-hint">Beide Dateien befinden sich im Projektordner. Die Dateiauswahl erfolgt per Klick oder Drag &amp; Drop.</div>
+      </div>
+    </div>
+
+    <div class="step-item">
+      <div class="step-num blue">2</div>
+      <div class="step-body">
+        <div class="step-title">Automatische Duplikatprüfung</div>
+        <div class="step-desc">Das Tool erkennt automatisch Einträge, die bereits in der Datenbasis vorhanden sind – per exaktem ID-Vergleich und normalisiertem Inhaltsvergleich (Titel, Frage, Version). Duplikate werden orange markiert und übersprungen.</div>
+        <span class="step-tag">Exakter ID-Vergleich</span>
+        <span class="step-tag">Inhaltsvergleich (Groß-/Kleinschreibung ignoriert)</span>
+      </div>
+    </div>
+
+    <div class="step-item">
+      <div class="step-num orange">3</div>
+      <div class="step-body">
+        <div class="step-title">Einzelentscheidungen treffen</div>
+        <div class="step-desc">Jeden Vorschlag einzeln prüfen: Details aufklappen, Meldebereich per Dropdown anpassen, Relevanz (Institut / Rechnungslegung / Ansatz) per Chip-Auswahl justieren, dann annehmen oder ablehnen.</div>
+        <div class="step-hint">Massenaktionen möglich: „Alle annehmen" oder „Alle ablehnen" pro Kategorie (Publikationen, Fristen, Q&amp;As, DPM).</div>
+      </div>
+    </div>
+
+    <div class="step-item">
+      <div class="step-num green">4</div>
+      <div class="step-body">
+        <div class="step-title">Exportieren &amp; Ablegen</div>
+        <div class="step-desc">„daten.json exportieren" klicken. Das Tool erzeugt eine neue <code>daten.json</code> mit allen bisherigen Einträgen plus den angenommenen Vorschlägen. Die heruntergeladene Datei ersetzt die alte <code>daten.json</code> im Projektordner.</div>
+        <span class="step-tag">Neue IDs werden automatisch vergeben</span>
+        <span class="step-tag">Metadaten (Datenstand, Aktualisierungsdatum) werden gesetzt</span>
+      </div>
+    </div>
+
+    <div class="step-item">
+      <div class="step-num" style="background:#444;">5</div>
+      <div class="step-body">
+        <div class="step-title">Cockpit neu laden</div>
+        <div class="step-desc"><code>index.html</code> öffnen und die neue <code>daten.json</code> laden. Alle freigegebenen Inhalte sind sofort sichtbar – kein Server, kein Deploy erforderlich.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Visueller Mini-Flow für den Review-Zyklus -->
+  <div class="flow-wrap" style="margin-top: 28px; background: #fff;">
+    <h3 style="text-align:left; margin-bottom:20px; color: var(--color-text); font-size:14px; text-transform:none; letter-spacing:0;">Review-Zyklus im Überblick</h3>
+    <div class="flow-diagram">
+      <div class="flow-node">
+        <div class="flow-box" style="border-color:#9E9E9E;">
+          <div class="flow-icon">🔍</div>
+          <div class="flow-label">Recherche</div>
+          <div class="flow-sub">vorschlaege.json<br>erstellen</div>
+        </div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node">
+        <div class="flow-box accent4">
+          <div class="flow-icon">🛠️</div>
+          <div class="flow-label">update_tool<br>.html öffnen</div>
+          <div class="flow-sub">Beide Dateien<br>laden</div>
+        </div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node">
+        <div class="flow-box accent2">
+          <div class="flow-icon">👁️</div>
+          <div class="flow-label">Einträge<br>prüfen</div>
+          <div class="flow-sub">Annehmen ✓<br>Ablehnen ✗</div>
+        </div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node">
+        <div class="flow-box accent3">
+          <div class="flow-icon">⬇️</div>
+          <div class="flow-label">daten.json<br>exportieren</div>
+          <div class="flow-sub">Datei im Ordner<br>ersetzen</div>
+        </div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node">
+        <div class="flow-box accent">
+          <div class="flow-icon">📊</div>
+          <div class="flow-label">Cockpit<br>aktuell</div>
+          <div class="flow-sub">Neue daten.json<br>laden</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- B3: Dateistruktur -->
+  <h3 style="margin: 36px 0 14px;">B.3 – Dateistruktur des Projekts</h3>
+  <p style="color:#333; font-size:14px; margin-bottom:12px;">Alle Dateien sind lokal – kein Server, keine Cloud-Abhängigkeiten, keine externen APIs.</p>
+
+  <table class="file-table">
+    <thead>
+      <tr>
+        <th>Datei</th>
+        <th>Zweck</th>
+        <th>Wer nutzt sie?</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="file-name">index.html</span></td>
+        <td>Hauptanwendung – Monitoring-Cockpit mit allen Tabs, Filtern und Ansichten (Einstiegsseite)</td>
+        <td>Führungsebene, Fachteam</td>
+      </tr>
+      <tr>
+        <td><span class="file-name">cockpit.html</span></td>
+        <td>Alternative Cockpit-Ansicht (gleicher Funktionsumfang wie <code>index.html</code>)</td>
+        <td>Führungsebene, Fachteam</td>
+      </tr>
+      <tr>
+        <td><span class="file-name">update_tool.html</span></td>
+        <td>Redaktionswerkzeug – Review und Freigabe neuer Vorschläge aus <code>vorschlaege.json</code></td>
+        <td>Redaktion / Datenadmin</td>
+      </tr>
+      <tr>
+        <td><span class="file-name">workflow.html</span></td>
+        <td>Diese Dokumentationsseite – Management-Überblick über Prozess, Quellen und Nutzung</td>
+        <td>Alle Nutzergruppen</td>
+      </tr>
+      <tr>
+        <td><span class="file-name">shared.css</span></td>
+        <td>Zentrale CSS-Datei – gemeinsame Styles (Fonts, Farben, Header, Footer, Badges) für alle HTML-Seiten</td>
+        <td>Wird von allen HTML-Seiten eingebunden</td>
+      </tr>
+      <tr>
+        <td><span class="file-name">daten.json</span></td>
+        <td>Produktive Datenbasis – alle freigegebenen Inhalte (Publikationen, Fristen, Q&amp;As, DPM)</td>
+        <td>Wird vom Cockpit geladen</td>
+      </tr>
+      <tr>
+        <td><span class="file-name">vorschlaege.json</span></td>
+        <td>Recherche-Staging – neue, noch nicht freigegebene Einträge vor dem Review</td>
+        <td>Wird ins Update-Tool geladen</td>
+      </tr>
+      <tr>
+        <td><span class="file-name">RECHERCHE_WORKFLOW.md</span></td>
+        <td>Detaillierter technischer Workflow für die Recherche (Quellenlogik, URL-Muster, Mapping-Tabellen)</td>
+        <td>Claude / technische Redaktion</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="info-box red" style="margin-top: 28px;">
+    <div class="info-box-title">⚠️ Hinweis zum Laden im Browser</div>
+    <p>Beim direkten Öffnen von <code>index.html</code> über <code>file://</code> kann der automatische Demo-Modus durch Browser-Sicherheitseinschränkungen blockiert sein. In diesem Fall einfach die <code>daten.json</code> manuell per Dateiauswahl laden – das funktioniert immer zuverlässig.</p>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       QUELLDOKUMENTE (fetch-basiert)
+  ═══════════════════════════════════════════════════════════════ -->
+  <div class="doc-section">
+    <div class="section-divider">
+      <h2>Quelldokumente</h2>
+      <div class="section-divider-line"></div>
+    </div>
+    <p style="color:#333; font-size:14px; margin-bottom: 20px;">
+      Die vollständigen Quelldokumente – abrufbar direkt hier im Browser. Klick auf einen Eintrag lädt die Datei per <code>fetch()</code> und rendert sie als formatierte Ansicht.
+    </p>
+
+    <!-- README.md -->
+    <div class="doc-panel" id="panel-readme">
+      <div class="doc-panel-header" onclick="toggleDoc('panel-readme', 'README.md')">
+        <div class="doc-panel-header-left">
+          <span class="doc-panel-filename">README.md</span>
+          <div>
+            <div class="doc-panel-title">Systemdokumentation</div>
+            <div class="doc-panel-meta">Dateibeschreibungen · Cockpit-Tabs · Datenstruktur · Update-Prozess</div>
+          </div>
+        </div>
+        <div class="doc-panel-toggle">▾</div>
+      </div>
+      <div class="doc-panel-body">
+        <div class="md-content" id="content-panel-readme">
+          <div class="doc-loading"><div class="doc-loading-spinner"></div>Lade README.md …</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RECHERCHE_WORKFLOW.md -->
+    <div class="doc-panel" id="panel-workflow">
+      <div class="doc-panel-header" onclick="toggleDoc('panel-workflow', 'RECHERCHE_WORKFLOW.md')">
+        <div class="doc-panel-header-left">
+          <span class="doc-panel-filename">RECHERCHE_WORKFLOW.md</span>
+          <div>
+            <div class="doc-panel-title">Technischer Recherche-Workflow</div>
+            <div class="doc-panel-meta">Quellenlogik · URL-Muster · Topic-Mapping · Ausgabeformat</div>
+          </div>
+        </div>
+        <div class="doc-panel-toggle">▾</div>
+      </div>
+      <div class="doc-panel-body">
+        <div class="md-content" id="content-panel-workflow">
+          <div class="doc-loading"><div class="doc-loading-spinner"></div>Lade RECHERCHE_WORKFLOW.md …</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /page-wrap -->
+
+<!-- ══════════════════════════════════════════════════════════════
+     SCRIPT: Markdown-Fetch-Viewer
+═══════════════════════════════════════════════════════════════ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.6/marked.min.js"></script>
+<script>
+/* ── Konfig ── */
+const DOCS = {
+  'panel-readme':   'README.md',
+  'panel-workflow': 'RECHERCHE_WORKFLOW.md'
+};
+const loaded = {};   // verhindert doppeltes Laden
+const opened = {};   // merkt ob Panel offen
+
+/* ── Minimales Marked-Setup ── */
+marked.setOptions({ gfm: true, breaks: false });
+
+/* ── Panel öffnen / schließen ── */
+function toggleDoc(panelId, filename) {
+  const panel   = document.getElementById(panelId);
+  const content = document.getElementById('content-' + panelId);
+  const isOpen  = panel.classList.contains('open');
+
+  if (isOpen) {
+    panel.classList.remove('open');
+    return;
+  }
+
+  panel.classList.add('open');
+
+  // Bereits geladen → fertig
+  if (loaded[panelId]) return;
+
+  // fetch() starten
+  fetch(filename)
+    .then(res => {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.text();
+    })
+    .then(md => {
+      loaded[panelId] = true;
+      content.innerHTML = marked.parse(md);
+      // Links in neuem Tab öffnen
+      content.querySelectorAll('a[href^="http"]').forEach(a => {
+        a.target = '_blank'; a.rel = 'noopener';
+      });
+    })
+    .catch(err => {
+      content.innerHTML = `
+        <div class="doc-error">
+          <span style="font-size:18px">⚠️</span>
+          <div>
+            <strong>Datei konnte nicht geladen werden</strong> – <code>${filename}</code><br>
+            <div class="doc-error-hint">
+              Mögliche Ursache: Die Seite wird direkt über <code>file://</code> geöffnet.<br>
+              Abhilfe: Einen lokalen Webserver verwenden (<code>python3 -m http.server</code> im Projektordner),
+              oder die Datei direkt im Texteditor öffnen.
+            </div>
+          </div>
+        </div>`;
+    });
+}
+</script>
+
+<!-- ══════════════════════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════════════════════ -->
+<footer class="site-footer">
+  <span>© 2026 S Rating und Risikosysteme GmbH · Internes Arbeitsmittel</span>
+  <div class="footer-links">
+    <a href="index.html">Cockpit</a>
+    <a href="update_tool.html">Update-Tool</a>
+    <a href="workflow.html" style="color:#fff; font-weight:600;">Workflow &amp; Doku</a>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,1397 @@
+{
+  "_meta": {
+    "recherchiert_am": "2026-05-15",
+    "recherchiert_von": "Claude (Testlauf)",
+    "startdatum_recherche": "2025-12-30",
+    "quellen_gecheckt": [
+      "eba.europa.eu (19 Topics, Reporting Frameworks, Q&A – 31 Q&As einzeln erfasst ab 30.12.2025)",
+      "bafin.de (Rundschreiben, Konsultationen, Auslegungsentscheidungen)",
+      "bundesbank.de (AnaCredit, WIFSta, Nationales Meldewesen, PRISMA)",
+      "ecb.europa.eu (IReF)",
+      "eur-lex.europa.eu (10 CELEX-Nummern, 2 neue Rechtsakte gefunden)"
+    ],
+    "zeitraum": "ab 30.12.2025",
+    "hinweis": "Testlauf mit hartem Startdatum 30.12.2025. Vorschlaege zur Aufnahme in daten.json – Review ueber update_tool.html"
+  },
+  "publikationen": [
+    {
+      "id": "vorschlag-pub-001",
+      "titel": "EBA Consultation Paper – Revised ITS on Supervisory Reporting (EBA/CP/2026/07) – Hauptdokument",
+      "quelle": "EBA",
+      "typ": "Konsultation (CP)",
+      "meldebereich": "uebergreifend",
+      "status": "konsultation",
+      "datum": "2026-04-09",
+      "frist": "2026-07-09",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI",
+          "Klein"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Groesstes Vereinfachungspaket fuer das aufsichtliche Meldewesen seit Einfuehrung von CRR/CRD IV. Zielt auf ca. 50% Reduzierung der Datenpunkte ab. Einfuehrung eines SNCI Core + Supplement-Ansatzes (Proportionalitaet), ueberarbeitete Stresstest-Integration sowie Neugestaltung mehrerer COREP/FINREP-Templates. Geplante Anwendung ab September 2027 (Phase 2) bzw. Dezember 2026 (Phase 1). 9 thematische Modulpapiere ergaenzen das Hauptdokument (CP Module 1-9). Separate Konsultationsfrist fuer IFRS-18-bezogene Teile kann abweichen.",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-04/ec63db1e-39b5-4c78-9e20-71bdfb0eed85/EBA%20CP%202026%2007%20%28Consultation%20paper%20on%20revised%20ITS%20on%20supervisory%20reporting%29.pdf",
+      "fundort": "https://www.eba.europa.eu/publications-and-media/publications?document_type=All&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "Simplification",
+        "ITS Supervisory Reporting",
+        "SNCI",
+        "DPM",
+        "Proportionalitaet",
+        "CRR3",
+        "COREP",
+        "FINREP"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-002",
+      "titel": "EBA CP Modul 1 – Liquidity and Asset Encumbrance (LCR, NSFR, AE)",
+      "quelle": "EBA",
+      "typ": "Konsultation (CP)",
+      "meldebereich": "corep",
+      "status": "konsultation",
+      "datum": "2026-04-09",
+      "frist": "2026-07-09",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Modulpapier zum EBA-Vereinfachungspaket (CP/2026/07). Betrifft Aenderungen an den Liquiditaetsmeldungen (LCR/NSFR) und den Asset-Encumbrance-Templates. SNCI-spezifische Erleichterungen vorgesehen.",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-04/b07eb583-21e1-4f0c-80f0-22d78b84989f/CP%20Module%201%20%E2%80%93%20Liquidity%20and%20AE.pdf",
+      "fundort": "https://www.eba.europa.eu/publications-and-media/publications?document_type=All&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "LCR",
+        "NSFR",
+        "ALMM",
+        "AE",
+        "Liquiditaet",
+        "SNCI",
+        "Simplification"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-003",
+      "titel": "EBA CP Modul 2 – FINREP (Financial Reporting)",
+      "quelle": "EBA",
+      "typ": "Konsultation (CP)",
+      "meldebereich": "finrep",
+      "status": "konsultation",
+      "datum": "2026-04-09",
+      "frist": "2026-07-09",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Modulpapier zum EBA-Vereinfachungspaket. Umfasst Aenderungen an FINREP-Templates einschliesslich IFRS-18-Anpassungen. SNCI-Proportionalitaetsregeln und Vereinfachungen der Bilanz- und GuV-Meldeformulare werden konsultiert.",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-04/9081f06a-ed8f-4b0e-bd80-5fa6b399e05a/CP%20Module%202%20-%20FINREP.pdf",
+      "fundort": "https://www.eba.europa.eu/publications-and-media/publications?document_type=All&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "FINREP",
+        "IFRS 18",
+        "HGB",
+        "SNCI",
+        "Simplification"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-004",
+      "titel": "EBA CP Modul 3 – Operational Risk Losses",
+      "quelle": "EBA",
+      "typ": "Konsultation (CP)",
+      "meldebereich": "corep",
+      "status": "konsultation",
+      "datum": "2026-04-09",
+      "frist": "2026-07-09",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Modulpapier zum EBA-Vereinfachungspaket. Behandelt Verlustdatenmeldungen fuer operationelle Risiken (C16.03 OPR BD). Konkretisierung der Anforderungen an die Aufschluesselung nach Ereignistypen im Rahmen der CRR3-Umsetzung.",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-04/867f9e45-a8bd-4931-b2c5-ef6a872d63b7/CP%20Module%203%20-%20Op%20Risk%20Losses.pdf",
+      "fundort": "https://www.eba.europa.eu/publications-and-media/publications?document_type=All&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "OpRisk",
+        "C16.03",
+        "OPR BD",
+        "CRR3",
+        "COREP"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-005",
+      "titel": "EBA CP Modul 4 – Stress Testing",
+      "quelle": "EBA",
+      "typ": "Konsultation (CP)",
+      "meldebereich": "corep",
+      "status": "konsultation",
+      "datum": "2026-04-09",
+      "frist": "2026-07-09",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Modulpapier zum EBA-Vereinfachungspaket. Integration der Stresstest-Meldeanforderungen in das regulaere COREP-Reporting. Vereinfachung der Benchmarking-Templates; erhoehte Relevanz fuer SI und groessere LSI.",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-04/3bcb008b-2b61-4b86-8049-17c0c0aec85c/CP%20Module%204%20-%20Stress%20testing.pdf",
+      "fundort": "https://www.eba.europa.eu/publications-and-media/publications?document_type=All&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "Stresstest",
+        "Benchmarking",
+        "COREP",
+        "Simplification"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-006",
+      "titel": "EBA CP Modul 5 – Market Risk (MKR, PruVal, CCR, CVA)",
+      "quelle": "EBA",
+      "typ": "Konsultation (CP)",
+      "meldebereich": "corep",
+      "status": "konsultation",
+      "datum": "2026-04-09",
+      "frist": "2026-07-09",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Modulpapier zum EBA-Vereinfachungspaket. Behandelt Marktrisiko-Meldungen (FRTB/SA-TB), Prudent Valuation, Gegenparteiausfallrisiko (CCR) und CVA-Risiko. Hoehere Relevanz fuer handelsbuchfuehrende Institute.",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-04/7556b581-5c4e-420a-971f-8adc8aa4294c/CP%20Module%205%20-%20MKR%2C%20PruVal%2C%20CCR%2C%20CVA.pdf",
+      "fundort": "https://www.eba.europa.eu/publications-and-media/publications?document_type=All&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "Marktrisiko",
+        "FRTB",
+        "CCR",
+        "CVA",
+        "PruVal",
+        "COREP"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-007",
+      "titel": "EBA CP Modul 6 – COREP Own Funds (Eigenmittel)",
+      "quelle": "EBA",
+      "typ": "Konsultation (CP)",
+      "meldebereich": "corep",
+      "status": "konsultation",
+      "datum": "2026-04-09",
+      "frist": "2026-07-09",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Modulpapier zum EBA-Vereinfachungspaket. Aenderungen an den Eigenmittelmeldungen (COREP C01-C17), insbesondere Anpassungen an CRR3-Anforderungen und Vereinfachungen fuer SNCI. Kernrelevanz fuer alle Sparkassen.",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-04/7fce535b-5173-43e7-b2b1-24e8d380e38e/CP%20Module%206%20-%20COREP%20own%20funds.pdf",
+      "fundort": "https://www.eba.europa.eu/publications-and-media/publications?document_type=All&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "COREP",
+        "Eigenmittel",
+        "CRR3",
+        "SNCI",
+        "C01",
+        "C02",
+        "Simplification"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-008",
+      "titel": "EBA CP Modul 8 – Alignment of Pillar 3 for SNCI (Proportionalitaet)",
+      "quelle": "EBA",
+      "typ": "Konsultation (CP)",
+      "meldebereich": "uebergreifend",
+      "status": "konsultation",
+      "datum": "2026-04-09",
+      "frist": "2026-07-09",
+      "relevanz": {
+        "institut": [
+          "SNCI",
+          "LSI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Fuer Sparkassen besonders relevantes Modulpapier: Ausgestaltung des SNCI-Kerns (Core-Set) und des erweiterten Supplements fuer Pillar-3-Offenlegung und Meldewesen. Konkretisiert, welche Templates fuer SNCI-Institute wegfallen oder vereinfacht werden. Direkte Auswirkung auf die Mehrheit der Sparkassen.",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-04/3cb9ac66-6d21-4fd2-b102-585dcbf82922/CP%20Module%208%20-%20Alignment%20of%20P3%20for%20SNCI.pdf",
+      "fundort": "https://www.eba.europa.eu/publications-and-media/publications?document_type=All&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "SNCI",
+        "Proportionalitaet",
+        "Pillar 3",
+        "Vereinfachung",
+        "LSI",
+        "Core-Set"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-009",
+      "titel": "EBA CP Modul 9 – Other Changes (Sonstige Aenderungen)",
+      "quelle": "EBA",
+      "typ": "Konsultation (CP)",
+      "meldebereich": "uebergreifend",
+      "status": "konsultation",
+      "datum": "2026-04-09",
+      "frist": "2026-07-09",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Sammelmodul fuer sonstige Aenderungen am ITS, die nicht in Module 1-8 fallen. Technische Korrekturen, Taxonomie-Anpassungen und redaktionelle Ueberarbeitungen der Meldevorschriften.",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-04/9a7ca863-20fd-4647-a3b5-ba6a06c8b94a/CP%20Module%209%20-%20Other%20changes.pdf",
+      "fundort": "https://www.eba.europa.eu/publications-and-media/publications?document_type=All&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "Sonstige Aenderungen",
+        "Taxonomie",
+        "ITS",
+        "Simplification"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-010",
+      "titel": "EBA REP 2026/07 – Report on Simplification of Reporting",
+      "quelle": "EBA",
+      "typ": "Opinion / Report",
+      "meldebereich": "uebergreifend",
+      "status": "veroeffentlicht",
+      "datum": "2026-04-09",
+      "frist": null,
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI",
+          "Klein"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Begleitbericht zur April-2026-Konsultation. Dokumentiert die Grundsaetze, Methodik und quantitativen Einsparungen des EBA-Vereinfachungsprogramms. Enthalt Analyse der identifizierten Redundanzen, Expected-Savings-Modell und Priorisierung nach Instituts-Typ.",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-04/b4a733ee-4d84-49bb-9ec1-dacea5e4ad4a/EBA%20REP%202026%2007%20%28Report%20on%20simplification%20of%20reporting%29.pdf",
+      "fundort": "https://www.eba.europa.eu/publications-and-media/publications?document_type=All&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "Simplification",
+        "Report",
+        "Datenpunktreduzierung",
+        "Effizienz"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-011",
+      "titel": "EBA REP 2026/08 – Report on National Data Collections",
+      "quelle": "EBA",
+      "typ": "Opinion / Report",
+      "meldebereich": "uebergreifend",
+      "status": "veroeffentlicht",
+      "datum": "2026-04-09",
+      "frist": null,
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Bericht zur nationalen Datenerhebung im Kontext des ITS-Vereinfachungsprogramms. Bewertet laenderspezifische Meldeanforderungen (u.a. Deutschland: PRISMA, FinaRisikoV) hinsichtlich Integration in den europaeischen COREP/FINREP-Rahmen.",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-04/c6f7db94-c9b3-42de-b1f9-ed1afce26ef9/EBA%20REP%202026%2008%20%28Report%20on%20national%20data%20collections%29.pdf",
+      "fundort": "https://www.eba.europa.eu/publications-and-media/publications?document_type=All&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "National Data",
+        "Nationales Meldewesen",
+        "PRISMA",
+        "FinaRisikoV",
+        "Harmonisierung"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-012",
+      "titel": "EBA Final Report – ITS on Supervisory Reporting of Third-Country Branches (CRD VI)",
+      "quelle": "EBA",
+      "typ": "Final Rule (GL/RTS/ITS)",
+      "meldebereich": "uebergreifend",
+      "status": "final",
+      "datum": "2026-03-05",
+      "frist": null,
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Finaler ITS fuer das Meldewesen von Drittlands-Zweigstellen (TCB) gemaess CRD VI. Definiert einheitliche Templates, Meldefrequenzen und Datenanforderungen fuer Finanz- und Aufsichtsinformationen von Drittlandszweigstellen, inkl. Head-Undertaking-Meldungen. Umsetzungsfrist: 2027. Direkte Relevanz vor allem fuer SI und grosse LSI mit internationalen Verbindungen.",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-03/250092d3-4244-44d1-885e-7122bf157e5c/Final%20Report%20on%20draft%20ITS%20on%20TCB%20supervisory%20reporting.pdf",
+      "fundort": "https://www.eba.europa.eu/publications-and-media/publications?document_type=All&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "Drittland-Zweigstellen",
+        "TCB",
+        "CRD VI",
+        "ITS",
+        "Third-Country Branches"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-013",
+      "titel": "EBA Reporting Framework 4.3 – Geplant Q2 2026 (TCB, AMLA)",
+      "quelle": "EBA",
+      "typ": "DPM / Reporting Framework",
+      "meldebereich": "uebergreifend",
+      "status": "geplant",
+      "datum": "2026-04-01",
+      "frist": null,
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Naechste Reporting-Framework-Version nach 4.2. Schwerpunkte: Neues ITS fuer Drittlands-Zweigstellen-Meldewesen (CRD VI) und AMLA-Meldeanforderungen. Anwendungsbeginn: Modulspezifisch ab Dezember 2026. Neu auf der EBA-Roadmap seit dem Testlauf-Startdatum.",
+      "url": "https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks/reporting-framework-43",
+      "fundort": "https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "DPM 4.3",
+        "Reporting Framework",
+        "TCB",
+        "AMLA",
+        "CRD VI",
+        "geplant"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-014",
+      "titel": "EBA Reporting Framework 4.4 – Geplant Q3 2026 (FINREP IFRS18, DORA, ESG, FRTB)",
+      "quelle": "EBA",
+      "typ": "DPM / Reporting Framework",
+      "meldebereich": "uebergreifend",
+      "status": "geplant",
+      "datum": "2026-04-01",
+      "frist": null,
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Umfassendes Framework-Update fuer Q3 2026. Phase 1 (ab 12/2026): FINREP-Anpassungen fuer IFRS 18, DORA-Reporting, Abwicklungs-Templates, Pillar-3-Offenlegungen. Phase 2 (ab 09/2027): ESG-Meldewesen, COREP OF/LE/LR, ALMM, LCR, Benchmarking, FRTB und neue Initial-Margin-Meldungen. Enthaelt das Simplification Package aus CP/2026/07.",
+      "url": "https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks/reporting-framework-4.4",
+      "fundort": "https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "DPM 4.4",
+        "Reporting Framework",
+        "ESG",
+        "FRTB",
+        "IFRS 18",
+        "DORA",
+        "Simplification",
+        "geplant"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-016",
+      "titel": "Bundesbank – PRISMA Regelkatalog (Nationales Meldewesen) – Update 31.03.2026",
+      "quelle": "Bundesbank",
+      "typ": "Technischer Hinweis",
+      "meldebereich": "nationales-meldewesen",
+      "status": "in-kraft",
+      "datum": "2026-03-31",
+      "frist": null,
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI",
+          "Klein"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Aktualisierter Validierungsregelkatalog fuer das nationale Meldewesen (PRISMA). Stand: 31.03.2026, Dateigroesse 487 KB. Betrifft alle Institute, die ihre nationalen Aufsichtsmeldungen ueber das PRISMA-Portal der Bundesbank einreichen (FinaRisikoV, KWG-Meldewesen, Millionenkreditmeldewesen, LiqV, AnzV). Regelaenderungen koennen Validierungsfehler bei kuenftigen Einreichungen ausloesen – Abgleich mit internen Validierungsregeln empfohlen.",
+      "url": "https://www.bundesbank.de/resource/blob/958372/700d9357c888ea7111f4fb7dff6e2831/472B63F073F071307366337C94F8C870/regelkatalog-data.xlsx",
+      "fundort": "https://www.bundesbank.de/de/service/meldewesen/bankenaufsicht/nationales-meldewesen",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "PRISMA",
+        "Validierungsregeln",
+        "Nationales Meldewesen",
+        "FinaRisikoV",
+        "KWG",
+        "Bundesbank"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-017",
+      "titel": "Richtlinie (EU) 2026/806 – BRRD-Reform (Fruehintervention, Abwicklungsvoraussetzungen, Finanzierung)",
+      "quelle": "EU-Parlament/Rat",
+      "typ": "Richtlinie",
+      "meldebereich": "uebergreifend",
+      "status": "in-kraft",
+      "datum": "2026-04-20",
+      "frist": null,
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Aenderungsrichtlinie zur BRRD (Richtlinie 2014/59/EU). Reformiert Fruehinterventionsmassnahmen, Abwicklungsvoraussetzungen und die Finanzierung von Abwicklungsmassnahmen. Aendert ausserdem Richtlinie 2014/24/EU hinsichtlich Bewertungsdienstleistungen bei der Abwicklung. Veroeffentlicht im Amtsblatt der EU (ABl. L, 2026/806) am 20.4.2026. Inkrafttreten: 10.5.2026. Umsetzungsfrist fuer Mitgliedstaaten zu pruefen. Teil eines Gesetzgebungspakets zusammen mit Verordnung 2026/808 (SRMR-Reform).",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX:32026L0806",
+      "fundort": "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX:32014L0059",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "BRRD",
+        "Abwicklung",
+        "Fruehintervention",
+        "Resolution",
+        "CELEX:32026L0806"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-019",
+      "titel": "BaFin Konsultation 02/2026 – 9. MaRisk-Novelle (Entwurf Rundschreiben BA)",
+      "quelle": "BaFin",
+      "typ": "Konsultation (CP)",
+      "meldebereich": "uebergreifend",
+      "status": "konsultation-abgeschlossen",
+      "datum": "2026-04-01",
+      "frist": "2026-05-08",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI",
+          "Klein"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Entwurf der 9. Novelle der MaRisk (Mindestanforderungen an das Risikomanagement, Rundschreiben BA). Wesentliche Aenderungen: Umsetzung EBA-Leitlinien zu IRRBB und CSRBB, IKT-Risiken (DORA-Alignment), Proportionalitaetsregelungen. Konsultationsfrist 08.05.2026 (abgelaufen). Finale Veroeffentlichung als Rundschreiben xx/2026 (BA) erwartet. Gemeinsam mit Bundesbank konsultiert.",
+      "url": "https://www.bafin.de/SharedDocs/Downloads/DE/Konsultation/2026/dl_kon_02_2026_rs_marisk-novelle_konsultationsfassung.html",
+      "fundort": "https://www.bafin.de/DE/unternehmen-maerkte/recht-regelungen/konsultationen/konsultationen_node.html",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "MaRisk",
+        "9. Novelle",
+        "IRRBB",
+        "CSRBB",
+        "DORA",
+        "Risikomanagement",
+        "BaFin",
+        "Rundschreiben (BA)"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-020",
+      "titel": "BaFin Konsultation 03/2026 – Verhaeltnismaessige Diversifizierungsmethoden Mengengeschaeft (Art. 123 CRR)",
+      "quelle": "BaFin",
+      "typ": "Konsultation (CP)",
+      "meldebereich": "corep",
+      "status": "konsultation-abgeschlossen",
+      "datum": "2026-04-16",
+      "frist": "2026-04-30",
+      "relevanz": {
+        "institut": [
+          "LSI",
+          "SNCI",
+          "Klein"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "KSA"
+        ]
+      },
+      "beschreibung": "Entwurf eines BaFin-Rundschreibens (BA) zur Uebernahme der EBA-Leitlinien fuer verhaeltnismaessige Diversifizierungsmethoden im Mengengeschaeft gemaess Art. 123 Abs. 1 CRR (EBA/GL/2026/02). Konkretisiert, wie Sparkassen und andere LSI/SNCI im KSA die Diversifizierungsanforderungen fuer Risikopositionen des Mengengeschaefts anwenden koennen. Konsultationsfrist 30.04.2026 (abgelaufen). BaFin beabsichtigt Uebernahme bis 19.05.2026.",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Konsultation/2026/kon_03_2026_rs_verhaeltnismaessige_diversifizierungsmethoden_ba.html",
+      "fundort": "https://www.bafin.de/DE/unternehmen-maerkte/recht-regelungen/konsultationen/konsultationen_node.html",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "Mengengeschaeft",
+        "Diversifizierung",
+        "Art. 123 CRR",
+        "KSA",
+        "EBA/GL/2026/02",
+        "BaFin",
+        "Rundschreiben (BA)",
+        "SNCI"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-021",
+      "titel": "BaFin Konsultation 04/2026 – ADC-Risikopositionen Wohnimmobilien (Art. 126a CRR)",
+      "quelle": "BaFin",
+      "typ": "Konsultation (CP)",
+      "meldebereich": "corep",
+      "status": "konsultation-abgeschlossen",
+      "datum": "2026-04-21",
+      "frist": "2026-05-05",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Entwurf eines BaFin-Rundschreibens (BA) zur Uebernahme der EBA-Leitlinien zu den ADC-Risikopositionen (Acquisition, Development and Construction) gegenueber Wohnimmobilien gemaess Art. 126a CRR (EBA/GL/2025/03). Regelt die aufsichtliche Behandlung und Meldung von Bautraeger- und Wohnbauprojektfinanzierungen im Kreditrisikostandardansatz. Konsultationsfrist 05.05.2026 (abgelaufen).",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Konsultation/2026/kon_04_2026_rs_adc_risikopositionen_ba.html",
+      "fundort": "https://www.bafin.de/DE/unternehmen-maerkte/recht-regelungen/konsultationen/konsultationen_node.html",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "ADC",
+        "Wohnimmobilien",
+        "Art. 126a CRR",
+        "EBA/GL/2025/03",
+        "KSA",
+        "BaFin",
+        "Rundschreiben (BA)",
+        "Immobilienfinanzierung"
+      ]
+    },
+    {
+      "id": "vorschlag-pub-018",
+      "titel": "Verordnung (EU) 2026/808 – SRMR-Reform (Fruehintervention, Abwicklungsvoraussetzungen, Finanzierung)",
+      "quelle": "EU-Parlament/Rat",
+      "typ": "Verordnung",
+      "meldebereich": "uebergreifend",
+      "status": "in-kraft",
+      "datum": "2026-04-20",
+      "frist": null,
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
+        ],
+        "ansatz": [
+          "IRBA",
+          "KSA"
+        ]
+      },
+      "beschreibung": "Aenderungsverordnung zur SRMR (Verordnung (EU) Nr. 806/2014). Reformiert parallel zur Richtlinie 2026/806 (BRRD) die Vorschriften fuer Fruehinterventionsmassnahmen, Abwicklungsvoraussetzungen und die Finanzierung von Abwicklungsmassnahmen im einheitlichen Abwicklungsmechanismus (SRM). Veroeffentlicht im Amtsblatt (ABl. L, 2026/808) am 20.4.2026. Inkrafttreten: 10.5.2026. Unmittelbare Geltung in allen Mitgliedstaaten (keine Umsetzung erforderlich).",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX:32026R0808",
+      "fundort": "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX:32014R0806",
+      "gefunden_am": "2026-05-15",
+      "tags": [
+        "SRMR",
+        "SRM",
+        "Abwicklung",
+        "Resolution",
+        "Fruehintervention",
+        "CELEX:32026R0808"
+      ]
+    }
+  ],
+  "fristen": [
+    {
+      "id": "vorschlag-frist-001",
+      "titel": "Konsultationsfrist – EBA CP/2026/07 (ITS Simplification, Module 1-9)",
+      "frist_datum": "2026-07-09",
+      "typ": "Konsultationsfrist",
+      "quelle": "EBA",
+      "bezug_publikation": "vorschlag-pub-001",
+      "beschreibung": "Frist fuer Stellungnahmen zum EBA-Hauptkonsultationspapier EBA/CP/2026/07 und den Modulpapieren 1-9 zur Vereinfachung des aufsichtlichen Meldewesens (revised ITS on supervisory reporting). Frist: ca. 3 Monate nach Veroeffentlichung am 09.04.2026.",
+      "gefunden_am": "2026-05-15"
+    },
+    {
+      "id": "vorschlag-frist-002",
+      "titel": "Erstanwendung EBA Reporting Framework 4.4 – Phase 1",
+      "frist_datum": "2026-12-01",
+      "typ": "Anwendungsdatum",
+      "quelle": "EBA",
+      "bezug_publikation": "vorschlag-pub-014",
+      "beschreibung": "Geplante Erstanwendung von Teilen des EBA Reporting Framework 4.4 (Phase 1: FINREP IFRS 18, DORA, Resolution, Pillar 3) ab Dezember 2026. Phase 2 (ESG, COREP, Vereinfachung) geplant ab September 2027.",
+      "gefunden_am": "2026-05-15"
+    },
+    {
+      "id": "vorschlag-frist-003",
+      "titel": "Erstanwendung EBA Reporting Framework 4.4 – Phase 2 (Simplification Package)",
+      "frist_datum": "2027-09-01",
+      "typ": "Anwendungsdatum",
+      "quelle": "EBA",
+      "bezug_publikation": "vorschlag-pub-014",
+      "beschreibung": "Geplante Erstanwendung des vollstaendigen EBA Reporting Framework 4.4 Phase 2 (Simplification Package inkl. SNCI-Vereinfachungen, ESG, COREP, FINREP) ab September 2027.",
+      "gefunden_am": "2026-05-15"
+    },
+    {
+      "id": "vorschlag-frist-005",
+      "titel": "Finale Uebernahme BaFin 03/2026 – Diversifizierungsmethoden Mengengeschaeft",
+      "frist_datum": "2026-05-19",
+      "typ": "Verwaltungspraxis-Anwendungsdatum",
+      "quelle": "BaFin",
+      "bezug_publikation": "vorschlag-pub-020",
+      "beschreibung": "BaFin beabsichtigt Uebernahme der EBA/GL/2026/02 (Art. 123 CRR, verhaeltnismaessige Diversifizierungsmethoden Mengengeschaeft) in ihre Verwaltungspraxis bis 19.05.2026.",
+      "gefunden_am": "2026-05-15"
+    },
+    {
+      "id": "vorschlag-frist-004",
+      "titel": "Inkrafttreten BRRD/SRMR-Reform (Richtlinie 2026/806 und Verordnung 2026/808)",
+      "frist_datum": "2026-05-10",
+      "typ": "Inkrafttreten",
+      "quelle": "EU-Parlament/Rat",
+      "bezug_publikation": "vorschlag-pub-017",
+      "beschreibung": "Inkrafttreten der BRRD-Reform-Richtlinie (2026/806) und SRMR-Reform-Verordnung (2026/808) am 10. Mai 2026 (20 Tage nach Veroeffentlichung im ABl. am 20.04.2026). Umsetzungsfrist der Richtlinie in nationales Recht noch zu ermitteln.",
+      "gefunden_am": "2026-05-15"
+    }
+  ],
+  "eba_qa": [
+    {
+      "id": "vorschlag-qa-001",
+      "qa_id": "2026_7778",
+      "titel": "Z0200 - templates that should be reported on an individual basis",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-30",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7778",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Fragt, ob eine Bank im individuellen Abwicklungsbericht auch Template Z02.00 für Tochtergesellschaften einreichen kann. Die EBA stellt klar: Jeder Bericht ist auf individueller Basis ausschließlich von der berichtspflichtigen Einheit selbst einzureichen."
+    },
+    {
+      "id": "vorschlag-qa-002",
+      "qa_id": "2026_7776",
+      "titel": "Z 07.01.1 to Z 07.01.5 consolidated reporting",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-30",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7776",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt, ob separate Länder-Templates in einem einzigen individuellen Abwicklungsbericht zusammengefasst werden können. EBA bestätigt: Z07.01 ist je aktivem Mitgliedstaat einmal einzureichen; Zweigstellen werden dem Land zugeordnet, in dem sie Leistungen erbringen."
+    },
+    {
+      "id": "vorschlag-qa-003",
+      "qa_id": "2026_7775",
+      "titel": "Completion of Z08.x Templates",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-30",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7775",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Stellt zahlreiche technische Fragen zur Befüllung der Z08.x-Templates (Service-IDs, Asset-IDs, Rollen, kritische Funktionen). Die EBA klärt: Ausgangspunkt ist der institutseigene Servicekatalog; Rollen und kritische Funktionen werden Services – nicht Verträgen – zugeordnet."
+    },
+    {
+      "id": "vorschlag-qa-004",
+      "qa_id": "2026_7767",
+      "titel": "Inconsistencies between ITS on resolution planning reporting versus Annotated Table Layout DPM 4.2",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-30",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7767",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Meldet Widersprüche zwischen DPM-4.2-Taxonomie und ITS-Anweisungen zum Feld 'Service Type' in Z08.01. Die EBA stellt klar: Unterkategorien aus Anhang II haben Vorrang; alle Haupt- und Unterkategorien sind in der Picklist verfügbar."
+    },
+    {
+      "id": "vorschlag-qa-005",
+      "qa_id": "2026_7739",
+      "titel": "II.29 Z 09.04 – FMI Services – CCPs – Alternative Providers (FMI 4)",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-30",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7739",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Fragt, ob ein Alternativanbieter, mit dem lediglich ein Eventualvertrag (ohne aktive Nutzung) besteht, in Z09.04 gemeldet werden muss. Die EBA stellt klar: Nur Anbieter mit bestehender Vertragsbeziehung und aktiver Nutzung sind in Z09.01 und Z09.04 zu melden."
+    },
+    {
+      "id": "vorschlag-qa-006",
+      "qa_id": "2026_7731",
+      "titel": "COREP Additional Liquidity Monitoring Metrics – technical implementation of DPM v4.2 for template C 66.01",
+      "topic": "Supervisory reporting - Liquidity (LCR, NSFR, AMM)",
+      "datum_veroeffentlichung": "2026-03-13",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7731",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "In DPM 4.2 wurde die Modellierung der Templates C_67.00.a/w geändert (SubCategory new_CO4 statt new_CO1), was die Meldung eines Nationalkennzeichens erschwert. Als temporäre Lösung bis DPM 4.3 gibt die EBA eine verbindliche Code-Abbildung für die verfügbaren Felder vor."
+    },
+    {
+      "id": "vorschlag-qa-007",
+      "qa_id": "2026_7730",
+      "titel": "Approach in case of misalignments in the taxonomy of the single data point model",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-03",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7730",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt das generelle Vorgehen bei Widersprüchen zwischen IT-Lösungen und DPM-Annotated-Tables in der Abwicklungsplanung. Vorrang haben die DPM-Annotated-Tables; Widersprüche sind per Q&A zu melden und werden in künftigen technischen Paketen behoben."
+    },
+    {
+      "id": "vorschlag-qa-008",
+      "qa_id": "2026_7729",
+      "titel": "Z 09.01 (FMI 1) – Reporting of FMI services related to payment systems under EBA 4.2",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-03",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7729",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Meldet, dass 'Zahlungssysteme' als System-Typ in Z09.01 c0040 in der DPM-Taxonomie nicht verfügbar ist, obwohl der IT-Anhang dies vorsieht. Als Übergangslösung gilt: 'Not applicable' in c0040, Angabe des Systemtyps in Spalte c0220."
+    },
+    {
+      "id": "vorschlag-qa-009",
+      "qa_id": "2026_7726",
+      "titel": "Clarification on whether onboarding capacity should assume full KYC/CDD or simplified crisis mode checks",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-30",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7726",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Fragt, ob beim Onboarding-Kapazitätsmaß (Abwicklungsplanung) vollständige KYC/CDD-Prüfungen oder vereinfachte Krisenverfahren anzunehmen sind. Die EBA stellt klar: Die theoretische Onboarding-Kapazität setzt voraus, dass KYC bereits durchgeführt wurde."
+    },
+    {
+      "id": "vorschlag-qa-010",
+      "qa_id": "2026_7716",
+      "titel": "LCR treatment of issuances with automatic optionality/knock-out features",
+      "topic": "Liquidity risk",
+      "datum_veroeffentlichung": "2026-04-24",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7716",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt die LCR-Behandlung von Schuldverschreibungen mit automatischen Knock-out-Merkmalen. Vor Eintritt des Auslöseereignisses gilt Art. 23 LCR-DR (Beurteilung durch die zuständige Behörde); nach Eintritt mit Tilgung innerhalb von 30 Tagen gilt Art. 28(6) LCR-DR."
+    },
+    {
+      "id": "vorschlag-qa-011",
+      "qa_id": "2026_7707",
+      "titel": "Z 07.02 – Mapping of economic functions to legal entities (FUNC 2)",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-30",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7707",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Fragt, ob in Z07.02 nur kritische oder alle wirtschaftlichen Funktionen zu melden sind. Die EBA klärt: Anders als Z07.04 enthält Z07.02 keine Einschränkung auf kritische Funktionen – alle wirtschaftlichen Funktionen der Gruppe sind zu melden."
+    },
+    {
+      "id": "vorschlag-qa-012",
+      "qa_id": "2026_7703",
+      "titel": "DPM 4.2 on SERV Template (Z.08.04)",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-30",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7703",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "In Template Z08.04 fehlt 'Critical Function ID' als Schlüsselfeld, was die Zuordnung mehrerer kritischer Funktionen zu einem Service erschwert. Die EBA bestätigt das Problem und empfiehlt als Übergangslösung, den Service-Titel mit Suffix _1, _2 etc. zu iterieren."
+    },
+    {
+      "id": "vorschlag-qa-013",
+      "qa_id": "2026_7688",
+      "titel": "US Hard test: adequacy of considering US charge-off rates corresponding to loss rates for exposures secured by US real estate",
+      "topic": "Credit risk",
+      "datum_veroeffentlichung": "2026-02-27",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7688",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt, ob US-amerikanische Charge-off-Raten der Federal Reserve als Verlustraten für den CRR-Hard-Test bei US-Immobilienengagements herangezogen werden können. Die EBA verneint: Die Datendefinitionen sind nicht mit den spezifischen EU-Anforderungen des CRR-Hard-Tests kompatibel."
+    },
+    {
+      "id": "vorschlag-qa-014",
+      "qa_id": "2026_7683",
+      "titel": "Template Z08.01: Validation rules contradict ITS requirements",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-03",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7683",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Meldet, dass Validierungsregel v6446_m (Service Recipient ≠ Service Provider) die Meldung gruppeninterner Leistungen blockiert. Die EBA bestätigt: Intra-entity-Services sind zulässig; Schweregrad von v6446_m wird von 'Error' auf 'Warning' abgesenkt."
+    },
+    {
+      "id": "vorschlag-qa-015",
+      "qa_id": "2026_7681",
+      "titel": "Reporting of key values for open sheet tables starting with Z 07.01",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-03",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7681",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt die Befüllung der Pflichtschlüsselfelder LCF und LCR in Z07.01-Templates. Für LCF sind nur Mitgliedstaatencodes zulässig; wenn keine Region anwendbar ist, wird LCR mit 'N/A' befüllt; bei Regionen ist der NUTS-2021-Code zu verwenden."
+    },
+    {
+      "id": "vorschlag-qa-016",
+      "qa_id": "2026_7679",
+      "titel": "Resolution 1 – how liabilities have to be reported on column 0056 of Z11.00",
+      "topic": "Resolution plans",
+      "datum_veroeffentlichung": "2026-04-03",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7679",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Fragt, in welchen Fällen Spalte c0056 'Type of Liability' in Z11.00 zu befüllen ist. Die EBA stellt klar: c0056 ist nur auszufüllen, wenn c0020 'Liabilities towards other entities of the resolution group' enthält; Validierungsregel e7484 hat Schweregrad 'Warning'."
+    },
+    {
+      "id": "vorschlag-qa-017",
+      "qa_id": "2025_7671",
+      "titel": "ITS Annex II Instructions – Z 08.01 Relevant services (SERV 1) – General questions",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-03",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7671",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Fragt, ob eine Muttergesellschaft für Tochtergesellschaften, die als Liquidierungsentitäten eingestuft sind, ebenfalls Z08.01 einreichen muss. Die EBA bestätigt: Art. 3(1) CIR verpflichtet zur Einreichung von Z08.01 für alle Gruppeneinheiten – keine Ausnahme auf Basis der Abwicklungsplanung."
+    },
+    {
+      "id": "vorschlag-qa-018",
+      "qa_id": "2025_7630",
+      "titel": "Reporting Framework 4.2 – Z_09.02 – FMI services – Mapping to Critical and Essential FMIs",
+      "topic": "BRRD Reporting",
+      "datum_veroeffentlichung": "2026-04-03",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7630",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt Granularität und Struktur der Befüllung von Z09.02 (FMI-Mapping auf kritische/wesentliche FMIs). Pro Connection-Country-CF ist eine Zeile zu melden; mehrere Einträge pro Feld sind unzulässig; bei DPM-Restriktionen ist die Meldung vorläufig auf kritische FMIs zu beschränken."
+    },
+    {
+      "id": "vorschlag-qa-019",
+      "qa_id": "2025_7614",
+      "titel": "Amount to be reported as MREL eligible amount and amount qualifying as Own Funds non-CET1 instruments",
+      "topic": "Resolution plans",
+      "datum_veroeffentlichung": "2026-04-03",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7614",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt, welche Beträge für MREL-Eignung und Eigenmittelqualifikation in den granularen Abwicklungsberichten (Z11–Z14) anzugeben sind. Maßgeblich ist die Methodik aus dem MREL-Reporting gem. ITS 2021/763 bzw. für Eigenmittel gem. ITS 2021/451."
+    },
+    {
+      "id": "vorschlag-qa-020",
+      "qa_id": "2025_7613",
+      "titel": "Classification of phishing-attacks as a reportable major ICT-related incident",
+      "topic": "ICT-related incidents (management / classification / reporting)",
+      "datum_veroeffentlichung": "2026-02-06",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7613",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt, ob Phishing-Angriffe auf Privatkunden als meldepflichtige ICT-Incidents unter DORA gelten. Phishing im privaten Bereich des Kunden ohne Auswirkung auf Institutsleistungen ist kein DORA-Incident; erst wenn das Institut selbst erfolgreich angegriffen wird, kann eine Meldepflicht entstehen."
+    },
+    {
+      "id": "vorschlag-qa-021",
+      "qa_id": "2025_7610",
+      "titel": "Reporting of debt securities issued but not yet paid up",
+      "topic": "Interest Rate Risk for Banking Book (IRRBB)",
+      "datum_veroeffentlichung": "2026-04-24",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7610",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt die Darstellung noch nicht eingezahlter Schuldverschreibungen in den IRRBB-Repricing-Templates J05/J06/J07. Verbindlichkeit und künftiger Mittelzufluss sind als gegenläufige Positionen in Zeile 0240 darzustellen; negative Werte sind in diesem Kontext zulässig."
+    },
+    {
+      "id": "vorschlag-qa-022",
+      "qa_id": "2025_7580",
+      "titel": "Reporting of unused prior permission amounts with no specification of subordination",
+      "topic": "MREL",
+      "datum_veroeffentlichung": "2026-04-03",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7580",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt, wie ungenutzte allgemeine Vorabgenehmigungsbeträge (GPP) ohne Rangfolgenspezifizierung in MREL-Templates zu melden sind. Übersteigt der GPP-Betrag die nachrangigen Positionen, ist der Residualbetrag in den Feldern für nicht-nachrangige Verbindlichkeiten (r0162/r0165) auszuweisen."
+    },
+    {
+      "id": "vorschlag-qa-023",
+      "qa_id": "2025_7539",
+      "titel": "Types of \"telephone services\" included under the definition of \"ICT services\"",
+      "topic": "ICT-related incidents (management / classification / reporting)",
+      "datum_veroeffentlichung": "2026-02-06",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7539",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt, ob Glasfasernetze (inkl. Dark Fibre) unter die DORA-Definition von ICT-Services fallen. Die ESAs stellen klar: Glasfaser ist kein analoger Telefondienst und daher nicht ausgenommen; die Ausnahme gilt ausschließlich für klassische analoge Sprachdienste über das PSTN."
+    },
+    {
+      "id": "vorschlag-qa-024",
+      "qa_id": "2025_7483",
+      "titel": "Calculation of Idiosyncratic and Systematic Risk",
+      "topic": "Supervisory reporting - COREP (incl. IP Losses)",
+      "datum_veroeffentlichung": "2026-01-09",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7483",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt den Umfang der Berechnung für Zeilen 0230/0240 im COREP-Template C25 (CVA – idiosynkratisches und systematisches Risiko). Einzubeziehen sind ausschließlich Transaktionen im Scope der Eigenmittelanforderungen für CVA-Risiko; befreite Transaktionen sind auszuschließen."
+    },
+    {
+      "id": "vorschlag-qa-025",
+      "qa_id": "2025_7473",
+      "titel": "Threshold exemptions from deduction from Common Equity Tier 1 items – Reporting within CoRep C 07.00",
+      "topic": "Supervisory reporting - COREP (incl. IP Losses)",
+      "datum_veroeffentlichung": "2026-01-09",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7473",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt, wo Handelsbuchtransaktionen, die gem. Art. 48(4) CRR mit 250% risikogewichtet werden, im COREP zu erfassen sind. Diese sind in Template C21.00 (Marktrisiko) zu melden, nicht in C07.00 (Kreditrisiko SA); Ausnahme bei Anwendung der Derogation gem. Art. 94 CRR."
+    },
+    {
+      "id": "vorschlag-qa-026",
+      "qa_id": "2025_7466",
+      "titel": "Public Authorities Exemption",
+      "topic": "Other DORA topics",
+      "datum_veroeffentlichung": "2026-02-06",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7466",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt, ob öffentliche Behörden, die ICT-Leistungen im Rahmen staatlicher Aufgaben erbringen, als ICT-Drittdienstleister unter DORA einzustufen sind. Die ESAs verneinen: Erwägungsgrund 63 gilt allgemein für alle öffentlichen Behörden bei staatlichen Tätigkeiten; Art. 30.2 DORA findet keine Anwendung."
+    },
+    {
+      "id": "vorschlag-qa-027",
+      "qa_id": "2025_7293",
+      "titel": "Requirements for the purpose of treating exposures secured by mortgages on immovable property as duly secured under CRR Article 124(2)",
+      "topic": "Credit risk",
+      "datum_veroeffentlichung": "2026-05-08",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7293",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt, ob eine vom Institut selbst abgeschlossene Portfolio-Versicherung gegen Schäden an Immobiliensicherheiten die Anforderungen von Art. 208(5) CRR erfüllt. Die EU-Kommission bejaht: Art. 208(5) schreibt nicht vor, wer die Versicherung abschließt; Portfolio-Lösungen des Instituts sind zulässig, sofern Überwachungsverfahren vorhanden sind."
+    },
+    {
+      "id": "vorschlag-qa-028",
+      "qa_id": "2024_7220",
+      "titel": "Use of credit assessments by ECAIs not in scope of Regulation (EC) No 1060/2009",
+      "topic": "Credit risk",
+      "datum_veroeffentlichung": "2026-03-13",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI",
+          "SNCI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2024_7220",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt, ob nicht-öffentliche (private) Ratings von ECAIs für die Risikogewichtung im Kreditrisiko-Standardansatz verwendet werden dürfen. Die EBA verneint: Art. 135(1) CRR erfordert öffentlich zugängliche oder per Abo verbreitete Ratings; private Ratings von ECAIs sind unzulässig."
+    },
+    {
+      "id": "vorschlag-qa-029",
+      "qa_id": "2024_7168",
+      "titel": "Passporting procedure for CIs and EMIs issuing tokens under MiCAR",
+      "topic": "Other MiCAR topics",
+      "datum_veroeffentlichung": "2026-05-08",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2024_7168",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt, ob bestehende Passporting-Verfahren unter CRD/E-Geld-Richtlinie für grenzüberschreitende ART/EMT-Ausgabe durch Kreditinstitute und E-Geld-Institute gelten. Die EU-Kommission bejaht: Art. 146 MiCAR erweitert Anhang I der CRD; für E-Geld-Institute gilt Art. 3(4) der E-Geld-Richtlinie."
+    },
+    {
+      "id": "vorschlag-qa-030",
+      "qa_id": "2024_7166",
+      "titel": "Publication of white papers",
+      "topic": "Authorisation of issuers of ARTs and EMTs (MiCAR)",
+      "datum_veroeffentlichung": "2026-05-08",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2024_7166",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt, ob die Veröffentlichungspflicht für White Papers nach Art. 28 MiCAR auch für von der Zulassungspflicht ausgenommene Emittenten (Art. 16(2)) gilt. Die EU-Kommission bejaht: Auch ausgenommene ART-Emittenten müssen ihr White Paper gemäß Art. 28 MiCAR öffentlich zugänglich machen."
+    },
+    {
+      "id": "vorschlag-qa-031",
+      "qa_id": "2024_7084",
+      "titel": "Qualification of crypto-asset service in case of exchange of electronic money tokens for other crypto-assets",
+      "topic": "Scope of MiCAR",
+      "datum_veroeffentlichung": "2026-05-08",
+      "relevanz": {
+        "institut": [
+          "SI",
+          "LSI"
+        ]
+      },
+      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2024_7084",
+      "fundort": "https://www.eba.europa.eu/single-rule-book-qa/all?qa_final_publishing_date_start=2025-12-30&media_topics=215",
+      "gefunden_am": "2026-05-15",
+      "beschreibung": "Klärt, ob der Tausch von E-Geld-Token gegen andere Krypto-Assets als 'Krypto gegen Krypto' oder 'Geldmittel gegen Krypto' einzustufen ist. Die EU-Kommission stellt klar: E-Geld-Token gelten zwar als Geldmittel, sind aber für MiCAR-Zwecke als Krypto-Assets zu behandeln."
+    }
+  ],
+  "dpm_versionen": [
+    {
+      "id": "vorschlag-dpm-001",
+      "version": "4.2",
+      "status": "in-kraft",
+      "datum_anwendung": "2025-12-01",
+      "beschreibung": "EBA Reporting Framework 4.2 (DPM 2.0). Final und anwendbar seit Dezember 2025. Erster vollstaendiger Release im neuen DPM-2.0-Format. Umfasst CRR3/CRD6-Anpassungen fuer alle Kernmeldemodule (COREP, FINREP, LCR/NSFR, Large Exposures, Leverage Ratio).",
+      "url": "https://www.eba.europa.eu/risk-and-data-analysis/reporting-frameworks/reporting-framework-42",
+      "fundort": "https://www.eba.europa.eu/risk-and-data-analysis/reporting-frameworks/reporting-framework-42",
+      "module": [
+        "corep",
+        "finrep",
+        "large-exposure",
+        "liquiditaet",
+        "leverage-ratio"
+      ],
+      "gefunden_am": "2026-05-15"
+    },
+    {
+      "id": "vorschlag-dpm-002",
+      "version": "4.3",
+      "status": "geplant",
+      "datum_anwendung": "2026-12-01",
+      "beschreibung": "EBA Reporting Framework 4.3. Geplant fuer Q4 2026. Inkrementelle Aenderungen gegenueber 4.2, insbesondere COREP-Anpassungen im Rahmen CRR3 sowie Resolution-Reporting-Anpassungen.",
+      "url": "https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks/reporting-framework-43",
+      "fundort": "https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks/reporting-framework-43",
+      "module": [
+        "corep",
+        "finrep"
+      ],
+      "gefunden_am": "2026-05-15"
+    },
+    {
+      "id": "vorschlag-dpm-003",
+      "version": "4.4",
+      "status": "geplant",
+      "datum_anwendung": "2027-09-01",
+      "beschreibung": "EBA Reporting Framework 4.4. Veroeffentlichung Q4 2026, Anwendung Phase 1 ab Dez 2026, Phase 2 ab Sep 2027. Schwerpunkte: ESG-Meldewesen, FRTB (IMA/SA), IFRS 18 FINREP, Simplification Package (~50% Datenpunktreduzierung, SNCI Core/Supplement), DORA-Reporting.",
+      "url": "https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks/reporting-framework-4.4",
+      "fundort": "https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks/reporting-framework-4.4",
+      "module": [
+        "corep",
+        "finrep",
+        "esg",
+        "leverage-ratio"
+      ],
+      "gefunden_am": "2026-05-15"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+/*
+ * shared.css – S Rating Meldewesen Cockpit
+ * Gemeinsame Basis-Styles für alle HTML-Seiten des Projekts.
+ * Eingebunden via: <link rel="stylesheet" href="shared.css">
+ *
+ * Enthält: Fonts · CSS-Variablen · Reset · Typografie
+ *          Header · Footer · Badges
+ */
+
+/* ══════════════════════════════════════════════════════════════
+   FONTS
+══════════════════════════════════════════════════════════════ */
+
+@font-face {
+  font-family: 'Spk Lt';
+  src: url('https://www.s-rating-risikosysteme.de/assets/fonts/WOFF/Sparkasse_web_Lt.woff') format('woff');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Spk Rg';
+  src: url('https://www.s-rating-risikosysteme.de/assets/fonts/WOFF/Sparkasse_web_Rg.woff') format('woff');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Spk Md';
+  src: url('https://www.s-rating-risikosysteme.de/assets/fonts/WOFF/Sparkasse_web_Md.woff') format('woff');
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Spk Head Rg';
+  src: url('https://www.s-rating-risikosysteme.de/assets/fonts/WOFF/SparkasseHead_web_Rg.woff') format('woff');
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   CSS VARIABLES
+══════════════════════════════════════════════════════════════ */
+
+:root {
+  --color-primary:       #EE0000;
+  --color-primary-hover: #C00000;
+  --color-text:          #000000;
+  --color-bg:            #FFFFFF;
+  --color-surface:       #E9E9E9;
+  --color-surface-2:     #F1F1F1;
+  --color-border:        #CCCCCC;
+  --color-muted:         #666666;
+  --color-success:       #2E7D32;
+  --color-warning:       #E65100;
+  --color-info:          #1565C0;
+  --color-purple:        #6A1B9A;
+  --font-sans:   "Spk Lt",      "Source Sans 3", Arial, sans-serif;
+  --font-head:   "Spk Head Rg", "Source Sans 3", Arial, sans-serif;
+  --font-md:     "Spk Md",      "Source Sans 3", Arial, sans-serif;
+  --font-rg:     "Spk Rg",      "Source Sans 3", Arial, sans-serif;
+  --radius:      4px;
+  --max-w:       1200px;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   RESET
+══════════════════════════════════════════════════════════════ */
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+/* ══════════════════════════════════════════════════════════════
+   BASE TYPOGRAPHY
+══════════════════════════════════════════════════════════════ */
+
+body {
+  font-family: var(--font-rg);
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+h1 { font-family: var(--font-head); font-size: 36px; line-height: 42px; margin: 0 0 6px; }
+h2 { font-family: var(--font-md);   font-size: 22px; line-height: 28px; margin: 0 0 16px; }
+h3 { font-family: var(--font-md);   font-size: 17px; line-height: 24px; margin: 0 0 8px; }
+p  { margin: 0 0 12px; }
+a  { color: var(--color-primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ══════════════════════════════════════════════════════════════
+   HEADER
+══════════════════════════════════════════════════════════════ */
+
+.site-header {
+  height: 80px;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 48px;
+  background: #fff;
+  border-bottom: 1px solid var(--color-border);
+  position: sticky; top: 0; z-index: 100;
+}
+.brand-logo {
+  display: block; width: 210px; height: 55px; flex: 0 0 auto;
+  background: url('https://www.s-rating-risikosysteme.de/assets/images/s-rating-logo_large.svg') no-repeat left center;
+  background-size: contain;
+  text-indent: -9999px; overflow: hidden;
+}
+.header-center {
+  flex: 1; text-align: center;
+  font-family: var(--font-md); font-size: 16px;
+  color: var(--color-muted);
+}
+.header-right {
+  display: flex; align-items: center; gap: 16px; flex: 0 0 auto;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   FOOTER
+══════════════════════════════════════════════════════════════ */
+
+.site-footer {
+  background: #444; color: #fff;
+  padding: 20px 48px;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 13px; margin-top: 0;
+}
+.site-footer a { color: #ccc; text-decoration: none; }
+.site-footer a:hover { color: #fff; text-decoration: underline; }
+.footer-links { display: flex; gap: 20px; }
+
+/* ══════════════════════════════════════════════════════════════
+   BADGES
+══════════════════════════════════════════════════════════════ */
+
+.badge {
+  display: inline-block; font-size: 11px; font-family: var(--font-md);
+  padding: 2px 8px; border-radius: 10px; white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+/* Status-Badges */
+.badge-status-in-kraft                    { background: #e8f5e9; color: #2E7D32; border-color: #a5d6a7; }
+.badge-status-final                       { background: #e3f2fd; color: #1565C0; border-color: #90caf9; }
+.badge-status-konsultation                { background: #fff3e0; color: #E65100; border-color: #ffcc80; }
+.badge-status-konsultation-abgeschlossen  { background: #f5f5f5; color: #666;    border-color: #ccc; }
+.badge-status-neu                         { background: #e3f2fd; color: #1565C0; border-color: #90caf9; }
+.badge-status-geplant                     { background: #f3e5f5; color: #6A1B9A; border-color: #ce93d8; }
+.badge-status-live                        { background: #e8f5e9; color: #2E7D32; border-color: #a5d6a7; }
+
+/* Quellen-Badges (cockpit: badge-quelle-*) */
+.badge-quelle-EBA        { background: #e8eaf6; color: #303f9f; border-color: #9fa8da; }
+.badge-quelle-EU-KOM     { background: #e0f2f1; color: #00695c; border-color: #80cbc4; }
+.badge-quelle-EZB        { background: #e1f5fe; color: #0277bd; border-color: #81d4fa; }
+.badge-quelle-BaFin      { background: #e8f5e9; color: #1b5e20; border-color: #a5d6a7; }
+.badge-quelle-Bundesbank { background: #ffebee; color: #b71c1c; border-color: #ef9a9a; }
+.badge-quelle-default    { background: #f5f5f5; color: #444;    border-color: #ccc; }
+
+/* Quellen-Badges (update_tool: badge-QUELLE) */
+.badge-EBA        { background: #e8eaf6; color: #303f9f; border-color: #9fa8da; }
+.badge-EU-KOM     { background: #e0f2f1; color: #00695c; border-color: #80cbc4; }
+.badge-EZB        { background: #e1f5fe; color: #0277bd; border-color: #81d4fa; }
+.badge-BaFin      { background: #e8f5e9; color: #1b5e20; border-color: #a5d6a7; }
+.badge-Bundesbank { background: #ffebee; color: #b71c1c; border-color: #ef9a9a; }
+
+/* Dringlichkeits-Badges */
+.badge-kritisch    { background: #ffebee; color: #b71c1c; border-color: #ef9a9a; }
+.badge-wichtig     { background: #fff3e0; color: #E65100; border-color: #ffcc80; }
+.badge-geplant     { background: #e3f2fd; color: #1565C0; border-color: #90caf9; }
+.badge-strategisch { background: #f3e5f5; color: #6A1B9A; border-color: #ce93d8; }
+
+/* Sonstige Badges */
+.badge-typ  { background: var(--color-surface-2); color: var(--color-muted); border-color: var(--color-border); }
+.badge-inst { background: #f5f5f5; color: #444; border-color: #ccc; font-size: 10px; }
+.badge-date { color: var(--color-muted); font-size: 11px; }
+.badge-dup  { background: #fff3e0; color: #E65100; border-color: #ffcc80; }
+.badge-kat  { background: var(--color-surface-2); color: var(--color-muted); border-color: var(--color-border); }
+.badge-new  { background: #e8f5e9; color: #2E7D32; border-color: #a5d6a7; }
+
+/* ══════════════════════════════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+  /* Header schrumpft: Logo kleiner, Titel ausblenden */
+  .site-header {
+    padding: 0 16px;
+    height: 60px;
+    gap: 8px;
+    overflow: hidden;
+  }
+  .brand-logo {
+    width: 130px;
+    height: 38px;
+    flex-shrink: 0;
+  }
+  .header-center { display: none; }
+  .header-right  { gap: 8px; flex-shrink: 0; }
+
+  /* Footer stapelt sich */
+  .site-footer {
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px 20px;
+    text-align: center;
+  }
+  .footer-links { justify-content: center; flex-wrap: wrap; gap: 12px; }
+}

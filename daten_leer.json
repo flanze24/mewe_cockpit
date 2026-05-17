@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "version": "2.0",
+    "datenstand": "2026-05-16",
+    "herausgeber": "S Rating und Risikosysteme GmbH",
+    "hinweis": "Datenbasis wird über vorschlaege.json + update_tool.html befüllt"
+  },
+
+  "stammdaten": {
+    "quellen": [
+      { "id": "EBA",        "label": "EBA",           "farbe": "#003DA5" },
+      { "id": "EU-KOM",     "label": "EU-Kommission", "farbe": "#0058A0" },
+      { "id": "EZB",        "label": "EZB",           "farbe": "#006AB0" },
+      { "id": "BaFin",      "label": "BaFin",         "farbe": "#004B2D" },
+      { "id": "Bundesbank", "label": "Bundesbank",    "farbe": "#CC0000" }
+    ],
+    "typen": [
+      "DPM / Reporting Framework",
+      "Konsultation (CP)",
+      "Final Rule (GL/RTS/ITS)",
+      "Opinion / Report",
+      "Verordnung / Richtlinie",
+      "Rundschreiben / Merkblatt",
+      "Statistisches Meldewesen",
+      "Aufsichtliches Meldewesen"
+    ],
+    "meldebereiche": [
+      { "id": "uebergreifend",  "label": "Übergreifend" },
+      { "id": "offenlegung",    "label": "Offenlegung" },
+      { "id": "corep",          "label": "COREP" },
+      { "id": "leverage-ratio", "label": "Leverage Ratio" },
+      { "id": "liquiditaet",    "label": "Liquiditätsmeldewesen" },
+      { "id": "large-exposure", "label": "Large Exposure" },
+      { "id": "finrep",         "label": "FINREP" },
+      { "id": "anacredit",      "label": "AnaCredit" },
+      { "id": "wifsta",         "label": "WiFSta" },
+      { "id": "iref",           "label": "IReF" },
+      { "id": "esg",            "label": "ESG Meldewesen" }
+    ],
+    "statuswerte": [
+      { "id": "neu",           "label": "Neu",          "farbe": "#1565C0" },
+      { "id": "konsultation",  "label": "Konsultation", "farbe": "#E65100" },
+      { "id": "final",         "label": "Final",        "farbe": "#2E7D32" },
+      { "id": "in-kraft",      "label": "In Kraft",     "farbe": "#4CAF50" },
+      { "id": "geplant",       "label": "Geplant",      "farbe": "#7B1FA2" }
+    ]
+  },
+
+  "publikationen": [],
+  "dpm_versionen": [],
+  "simplification_its": [],
+  "fristen": [],
+  "eba_qa": []
+}
