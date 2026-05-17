@@ -847,10 +847,12 @@ function initCockpit() {
   badge.classList.add('loaded');
   document.getElementById('footerDatenstand').textContent = 'Letzte Aktualisierung: ' + formatDate(letzteAkt);
 
-  // Datenzeitraum: min/max-Datum aus allen Publikationen ableiten
-  const allDates = (DATA.publikationen || [])
-    .map(p => p.datum).filter(Boolean)
-    .map(d => new Date(d)).filter(d => !isNaN(d));
+  // Datenzeitraum: min/max-Veröffentlichungsdatum aus Publikationen und EBA Q&As
+  // (Fristen-Daten und DPM-Anwendungsdaten sind Stichtagsdaten, keine Veröffentlichungsdaten)
+  const allDates = [
+    ...(DATA.publikationen || []).map(p => p.datum),
+    ...(DATA.eba_qa        || []).map(q => q.datum),
+  ].filter(Boolean).map(d => new Date(d)).filter(d => !isNaN(d));
   if (allDates.length > 0) {
     const minD = new Date(Math.min(...allDates));
     const maxD = new Date(Math.max(...allDates));

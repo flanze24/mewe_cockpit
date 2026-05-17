@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": "2.0",
-    "datenstand": "2026-05-16",
+    "datenstand": "2026-05-17",
     "herausgeber": "S Rating und Risikosysteme GmbH",
     "hinweis": "Datenbasis wird über vorschlaege.json + update_tool.html befüllt",
-    "letzte_aktualisierung": "2026-05-16"
+    "letzte_aktualisierung": "2026-05-17"
   },
   "stammdaten": {
     "quellen": [
@@ -88,10 +88,6 @@
       {
         "id": "esg",
         "label": "ESG Meldewesen"
-      },
-      {
-        "id": "abwicklung",
-        "label": "Abwicklung / MREL"
       }
     ],
     "statuswerte": [
@@ -236,7 +232,7 @@
       "titel": "EBA CP Modul 3 – Operational Risk Losses",
       "quelle": "EBA",
       "typ": "Konsultation (CP)",
-      "meldebereich": "corep",
+      "meldebereich": "uebergreifend",
       "status": "konsultation",
       "datum": "2026-04-09",
       "frist": "2026-07-09",
@@ -270,7 +266,7 @@
       "titel": "EBA CP Modul 4 – Stress Testing",
       "quelle": "EBA",
       "typ": "Konsultation (CP)",
-      "meldebereich": "corep",
+      "meldebereich": "uebergreifend",
       "status": "konsultation",
       "datum": "2026-04-09",
       "frist": "2026-07-09",
@@ -372,7 +368,7 @@
       "titel": "EBA CP Modul 8 – Alignment of Pillar 3 for SNCI (Proportionalitaet)",
       "quelle": "EBA",
       "typ": "Konsultation (CP)",
-      "meldebereich": "uebergreifend",
+      "meldebereich": "offenlegung",
       "status": "konsultation",
       "datum": "2026-04-09",
       "frist": "2026-07-09",
@@ -612,7 +608,7 @@
       "titel": "Bundesbank – PRISMA Regelkatalog (Nationales Meldewesen) – Update 31.03.2026",
       "quelle": "Bundesbank",
       "typ": "Technischer Hinweis",
-      "meldebereich": "nationales-meldewesen",
+      "meldebereich": "uebergreifend",
       "status": "in-kraft",
       "datum": "2026-03-31",
       "frist": null,
@@ -916,51 +912,24 @@
   "eba_qa": [
     {
       "id": "qa-001",
-      "qa_id": "2026_7778",
-      "titel": "Z0200 - templates that should be reported on an individual basis",
-      "topic": "BRRD Reporting",
-      "datum_veroeffentlichung": "2026-04-30",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7778",
-      "beschreibung": "Fragt, ob eine Bank im individuellen Abwicklungsbericht auch Template Z02.00 für Tochtergesellschaften einreichen kann. Die EBA stellt klar: Jeder Bericht ist auf individueller Basis ausschließlich von der berichtspflichtigen Einheit selbst einzureichen."
-    },
-    {
-      "id": "qa-002",
       "qa_id": "2026_7776",
       "titel": "Z 07.01.1 to Z 07.01.5 consolidated reporting",
       "topic": "BRRD Reporting",
       "datum_veroeffentlichung": "2026-04-30",
       "relevanz": {
         "institut": [
-          "SI",
-          "LSI"
+          "SI"
+        ],
+        "rl": [
+          "IFRS"
         ]
       },
       "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7776",
-      "beschreibung": "Klärt, ob separate Länder-Templates in einem einzigen individuellen Abwicklungsbericht zusammengefasst werden können. EBA bestätigt: Z07.01 ist je aktivem Mitgliedstaat einmal einzureichen; Zweigstellen werden dem Land zugeordnet, in dem sie Leistungen erbringen."
+      "beschreibung": "Klärt, ob separate Länder-Templates in einem einzigen individuellen Abwicklungsbericht zusammengefasst werden können. EBA bestätigt: Z07.01 ist je aktivem Mitgliedstaat einmal einzureichen; Zweigstellen werden dem Land zugeordnet, in dem sie Leistungen erbringen.",
+      "meldebereich": "finrep"
     },
     {
-      "id": "qa-003",
-      "qa_id": "2026_7775",
-      "titel": "Completion of Z08.x Templates",
-      "topic": "BRRD Reporting",
-      "datum_veroeffentlichung": "2026-04-30",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7775",
-      "beschreibung": "Stellt zahlreiche technische Fragen zur Befüllung der Z08.x-Templates (Service-IDs, Asset-IDs, Rollen, kritische Funktionen). Die EBA klärt: Ausgangspunkt ist der institutseigene Servicekatalog; Rollen und kritische Funktionen werden Services – nicht Verträgen – zugeordnet."
-    },
-    {
-      "id": "qa-004",
+      "id": "qa-002",
       "qa_id": "2026_7767",
       "titel": "Inconsistencies between ITS on resolution planning reporting versus Annotated Table Layout DPM 4.2",
       "topic": "BRRD Reporting",
@@ -972,25 +941,11 @@
         ]
       },
       "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7767",
-      "beschreibung": "Meldet Widersprüche zwischen DPM-4.2-Taxonomie und ITS-Anweisungen zum Feld 'Service Type' in Z08.01. Die EBA stellt klar: Unterkategorien aus Anhang II haben Vorrang; alle Haupt- und Unterkategorien sind in der Picklist verfügbar."
+      "beschreibung": "Meldet Widersprüche zwischen DPM-4.2-Taxonomie und ITS-Anweisungen zum Feld 'Service Type' in Z08.01. Die EBA stellt klar: Unterkategorien aus Anhang II haben Vorrang; alle Haupt- und Unterkategorien sind in der Picklist verfügbar.",
+      "meldebereich": "finrep"
     },
     {
-      "id": "qa-005",
-      "qa_id": "2026_7739",
-      "titel": "II.29 Z 09.04 – FMI Services – CCPs – Alternative Providers (FMI 4)",
-      "topic": "BRRD Reporting",
-      "datum_veroeffentlichung": "2026-04-30",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7739",
-      "beschreibung": "Fragt, ob ein Alternativanbieter, mit dem lediglich ein Eventualvertrag (ohne aktive Nutzung) besteht, in Z09.04 gemeldet werden muss. Die EBA stellt klar: Nur Anbieter mit bestehender Vertragsbeziehung und aktiver Nutzung sind in Z09.01 und Z09.04 zu melden."
-    },
-    {
-      "id": "qa-006",
+      "id": "qa-003",
       "qa_id": "2026_7731",
       "titel": "COREP Additional Liquidity Monitoring Metrics – technical implementation of DPM v4.2 for template C 66.01",
       "topic": "Supervisory reporting - Liquidity (LCR, NSFR, AMM)",
@@ -1003,55 +958,26 @@
         ]
       },
       "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7731",
-      "beschreibung": "In DPM 4.2 wurde die Modellierung der Templates C_67.00.a/w geändert (SubCategory new_CO4 statt new_CO1), was die Meldung eines Nationalkennzeichens erschwert. Als temporäre Lösung bis DPM 4.3 gibt die EBA eine verbindliche Code-Abbildung für die verfügbaren Felder vor."
+      "beschreibung": "In DPM 4.2 wurde die Modellierung der Templates C_67.00.a/w geändert (SubCategory new_CO4 statt new_CO1), was die Meldung eines Nationalkennzeichens erschwert. Als temporäre Lösung bis DPM 4.3 gibt die EBA eine verbindliche Code-Abbildung für die verfügbaren Felder vor.",
+      "meldebereich": "liquiditaet"
     },
     {
-      "id": "qa-007",
-      "qa_id": "2026_7730",
-      "titel": "Approach in case of misalignments in the taxonomy of the single data point model",
-      "topic": "BRRD Reporting",
-      "datum_veroeffentlichung": "2026-04-03",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7730",
-      "beschreibung": "Klärt das generelle Vorgehen bei Widersprüchen zwischen IT-Lösungen und DPM-Annotated-Tables in der Abwicklungsplanung. Vorrang haben die DPM-Annotated-Tables; Widersprüche sind per Q&A zu melden und werden in künftigen technischen Paketen behoben."
-    },
-    {
-      "id": "qa-008",
+      "id": "qa-004",
       "qa_id": "2026_7729",
       "titel": "Z 09.01 (FMI 1) – Reporting of FMI services related to payment systems under EBA 4.2",
       "topic": "BRRD Reporting",
       "datum_veroeffentlichung": "2026-04-03",
       "relevanz": {
         "institut": [
-          "SI",
-          "LSI"
+          "SI"
         ]
       },
       "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7729",
-      "beschreibung": "Meldet, dass 'Zahlungssysteme' als System-Typ in Z09.01 c0040 in der DPM-Taxonomie nicht verfügbar ist, obwohl der IT-Anhang dies vorsieht. Als Übergangslösung gilt: 'Not applicable' in c0040, Angabe des Systemtyps in Spalte c0220."
+      "beschreibung": "Meldet, dass 'Zahlungssysteme' als System-Typ in Z09.01 c0040 in der DPM-Taxonomie nicht verfügbar ist, obwohl der IT-Anhang dies vorsieht. Als Übergangslösung gilt: 'Not applicable' in c0040, Angabe des Systemtyps in Spalte c0220.",
+      "meldebereich": "finrep"
     },
     {
-      "id": "qa-009",
-      "qa_id": "2026_7726",
-      "titel": "Clarification on whether onboarding capacity should assume full KYC/CDD or simplified crisis mode checks",
-      "topic": "BRRD Reporting",
-      "datum_veroeffentlichung": "2026-04-30",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7726",
-      "beschreibung": "Fragt, ob beim Onboarding-Kapazitätsmaß (Abwicklungsplanung) vollständige KYC/CDD-Prüfungen oder vereinfachte Krisenverfahren anzunehmen sind. Die EBA stellt klar: Die theoretische Onboarding-Kapazität setzt voraus, dass KYC bereits durchgeführt wurde."
-    },
-    {
-      "id": "qa-010",
+      "id": "qa-005",
       "qa_id": "2026_7716",
       "titel": "LCR treatment of issuances with automatic optionality/knock-out features",
       "topic": "Liquidity risk",
@@ -1067,37 +993,7 @@
       "beschreibung": "Klärt die LCR-Behandlung von Schuldverschreibungen mit automatischen Knock-out-Merkmalen. Vor Eintritt des Auslöseereignisses gilt Art. 23 LCR-DR (Beurteilung durch die zuständige Behörde); nach Eintritt mit Tilgung innerhalb von 30 Tagen gilt Art. 28(6) LCR-DR."
     },
     {
-      "id": "qa-011",
-      "qa_id": "2026_7707",
-      "titel": "Z 07.02 – Mapping of economic functions to legal entities (FUNC 2)",
-      "topic": "BRRD Reporting",
-      "datum_veroeffentlichung": "2026-04-30",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7707",
-      "beschreibung": "Fragt, ob in Z07.02 nur kritische oder alle wirtschaftlichen Funktionen zu melden sind. Die EBA klärt: Anders als Z07.04 enthält Z07.02 keine Einschränkung auf kritische Funktionen – alle wirtschaftlichen Funktionen der Gruppe sind zu melden."
-    },
-    {
-      "id": "qa-012",
-      "qa_id": "2026_7703",
-      "titel": "DPM 4.2 on SERV Template (Z.08.04)",
-      "topic": "BRRD Reporting",
-      "datum_veroeffentlichung": "2026-04-30",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7703",
-      "beschreibung": "In Template Z08.04 fehlt 'Critical Function ID' als Schlüsselfeld, was die Zuordnung mehrerer kritischer Funktionen zu einem Service erschwert. Die EBA bestätigt das Problem und empfiehlt als Übergangslösung, den Service-Titel mit Suffix _1, _2 etc. zu iterieren."
-    },
-    {
-      "id": "qa-013",
+      "id": "qa-006",
       "qa_id": "2026_7688",
       "titel": "US Hard test: adequacy of considering US charge-off rates corresponding to loss rates for exposures secured by US real estate",
       "topic": "Credit risk",
@@ -1105,121 +1001,34 @@
       "relevanz": {
         "institut": [
           "SI",
-          "LSI",
-          "SNCI"
+          "LSI"
+        ],
+        "ansatz": [
+          "KSA",
+          "IRBA"
         ]
       },
       "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7688",
-      "beschreibung": "Klärt, ob US-amerikanische Charge-off-Raten der Federal Reserve als Verlustraten für den CRR-Hard-Test bei US-Immobilienengagements herangezogen werden können. Die EBA verneint: Die Datendefinitionen sind nicht mit den spezifischen EU-Anforderungen des CRR-Hard-Tests kompatibel."
+      "beschreibung": "Klärt, ob US-amerikanische Charge-off-Raten der Federal Reserve als Verlustraten für den CRR-Hard-Test bei US-Immobilienengagements herangezogen werden können. Die EBA verneint: Die Datendefinitionen sind nicht mit den spezifischen EU-Anforderungen des CRR-Hard-Tests kompatibel.",
+      "meldebereich": "corep"
     },
     {
-      "id": "qa-014",
-      "qa_id": "2026_7683",
-      "titel": "Template Z08.01: Validation rules contradict ITS requirements",
-      "topic": "BRRD Reporting",
-      "datum_veroeffentlichung": "2026-04-03",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7683",
-      "beschreibung": "Meldet, dass Validierungsregel v6446_m (Service Recipient ≠ Service Provider) die Meldung gruppeninterner Leistungen blockiert. Die EBA bestätigt: Intra-entity-Services sind zulässig; Schweregrad von v6446_m wird von 'Error' auf 'Warning' abgesenkt."
-    },
-    {
-      "id": "qa-015",
-      "qa_id": "2026_7681",
-      "titel": "Reporting of key values for open sheet tables starting with Z 07.01",
-      "topic": "BRRD Reporting",
-      "datum_veroeffentlichung": "2026-04-03",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7681",
-      "beschreibung": "Klärt die Befüllung der Pflichtschlüsselfelder LCF und LCR in Z07.01-Templates. Für LCF sind nur Mitgliedstaatencodes zulässig; wenn keine Region anwendbar ist, wird LCR mit 'N/A' befüllt; bei Regionen ist der NUTS-2021-Code zu verwenden."
-    },
-    {
-      "id": "qa-016",
-      "qa_id": "2026_7679",
-      "titel": "Resolution 1 – how liabilities have to be reported on column 0056 of Z11.00",
-      "topic": "Resolution plans",
-      "datum_veroeffentlichung": "2026-04-03",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2026_7679",
-      "beschreibung": "Fragt, in welchen Fällen Spalte c0056 'Type of Liability' in Z11.00 zu befüllen ist. Die EBA stellt klar: c0056 ist nur auszufüllen, wenn c0020 'Liabilities towards other entities of the resolution group' enthält; Validierungsregel e7484 hat Schweregrad 'Warning'."
-    },
-    {
-      "id": "qa-017",
-      "qa_id": "2025_7671",
-      "titel": "ITS Annex II Instructions – Z 08.01 Relevant services (SERV 1) – General questions",
-      "topic": "BRRD Reporting",
-      "datum_veroeffentlichung": "2026-04-03",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7671",
-      "beschreibung": "Fragt, ob eine Muttergesellschaft für Tochtergesellschaften, die als Liquidierungsentitäten eingestuft sind, ebenfalls Z08.01 einreichen muss. Die EBA bestätigt: Art. 3(1) CIR verpflichtet zur Einreichung von Z08.01 für alle Gruppeneinheiten – keine Ausnahme auf Basis der Abwicklungsplanung."
-    },
-    {
-      "id": "qa-018",
-      "qa_id": "2025_7630",
-      "titel": "Reporting Framework 4.2 – Z_09.02 – FMI services – Mapping to Critical and Essential FMIs",
-      "topic": "BRRD Reporting",
-      "datum_veroeffentlichung": "2026-04-03",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7630",
-      "beschreibung": "Klärt Granularität und Struktur der Befüllung von Z09.02 (FMI-Mapping auf kritische/wesentliche FMIs). Pro Connection-Country-CF ist eine Zeile zu melden; mehrere Einträge pro Feld sind unzulässig; bei DPM-Restriktionen ist die Meldung vorläufig auf kritische FMIs zu beschränken."
-    },
-    {
-      "id": "qa-019",
+      "id": "qa-007",
       "qa_id": "2025_7614",
       "titel": "Amount to be reported as MREL eligible amount and amount qualifying as Own Funds non-CET1 instruments",
       "topic": "Resolution plans",
       "datum_veroeffentlichung": "2026-04-03",
       "relevanz": {
         "institut": [
-          "SI",
-          "LSI"
+          "SI"
         ]
       },
       "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7614",
-      "beschreibung": "Klärt, welche Beträge für MREL-Eignung und Eigenmittelqualifikation in den granularen Abwicklungsberichten (Z11–Z14) anzugeben sind. Maßgeblich ist die Methodik aus dem MREL-Reporting gem. ITS 2021/763 bzw. für Eigenmittel gem. ITS 2021/451."
+      "beschreibung": "Klärt, welche Beträge für MREL-Eignung und Eigenmittelqualifikation in den granularen Abwicklungsberichten (Z11–Z14) anzugeben sind. Maßgeblich ist die Methodik aus dem MREL-Reporting gem. ITS 2021/763 bzw. für Eigenmittel gem. ITS 2021/451.",
+      "meldebereich": "finrep"
     },
     {
-      "id": "qa-020",
-      "qa_id": "2025_7613",
-      "titel": "Classification of phishing-attacks as a reportable major ICT-related incident",
-      "topic": "ICT-related incidents (management / classification / reporting)",
-      "datum_veroeffentlichung": "2026-02-06",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI",
-          "SNCI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7613",
-      "beschreibung": "Klärt, ob Phishing-Angriffe auf Privatkunden als meldepflichtige ICT-Incidents unter DORA gelten. Phishing im privaten Bereich des Kunden ohne Auswirkung auf Institutsleistungen ist kein DORA-Incident; erst wenn das Institut selbst erfolgreich angegriffen wird, kann eine Meldepflicht entstehen."
-    },
-    {
-      "id": "qa-021",
+      "id": "qa-008",
       "qa_id": "2025_7610",
       "titel": "Reporting of debt securities issued but not yet paid up",
       "topic": "Interest Rate Risk for Banking Book (IRRBB)",
@@ -1228,45 +1037,35 @@
         "institut": [
           "SI",
           "LSI",
-          "SNCI"
+          "SNCI",
+          "Klein"
         ]
       },
       "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7610",
-      "beschreibung": "Klärt die Darstellung noch nicht eingezahlter Schuldverschreibungen in den IRRBB-Repricing-Templates J05/J06/J07. Verbindlichkeit und künftiger Mittelzufluss sind als gegenläufige Positionen in Zeile 0240 darzustellen; negative Werte sind in diesem Kontext zulässig."
+      "beschreibung": "Klärt die Darstellung noch nicht eingezahlter Schuldverschreibungen in den IRRBB-Repricing-Templates J05/J06/J07. Verbindlichkeit und künftiger Mittelzufluss sind als gegenläufige Positionen in Zeile 0240 darzustellen; negative Werte sind in diesem Kontext zulässig.",
+      "meldebereich": "uebergreifend"
     },
     {
-      "id": "qa-022",
+      "id": "qa-009",
       "qa_id": "2025_7580",
       "titel": "Reporting of unused prior permission amounts with no specification of subordination",
       "topic": "MREL",
       "datum_veroeffentlichung": "2026-04-03",
       "relevanz": {
         "institut": [
-          "SI",
-          "LSI"
+          "SI"
+        ],
+        "rl": [
+          "IFRS",
+          "HGB"
         ]
       },
       "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7580",
-      "beschreibung": "Klärt, wie ungenutzte allgemeine Vorabgenehmigungsbeträge (GPP) ohne Rangfolgenspezifizierung in MREL-Templates zu melden sind. Übersteigt der GPP-Betrag die nachrangigen Positionen, ist der Residualbetrag in den Feldern für nicht-nachrangige Verbindlichkeiten (r0162/r0165) auszuweisen."
+      "beschreibung": "Klärt, wie ungenutzte allgemeine Vorabgenehmigungsbeträge (GPP) ohne Rangfolgenspezifizierung in MREL-Templates zu melden sind. Übersteigt der GPP-Betrag die nachrangigen Positionen, ist der Residualbetrag in den Feldern für nicht-nachrangige Verbindlichkeiten (r0162/r0165) auszuweisen.",
+      "meldebereich": "finrep"
     },
     {
-      "id": "qa-023",
-      "qa_id": "2025_7539",
-      "titel": "Types of \"telephone services\" included under the definition of \"ICT services\"",
-      "topic": "ICT-related incidents (management / classification / reporting)",
-      "datum_veroeffentlichung": "2026-02-06",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI",
-          "SNCI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7539",
-      "beschreibung": "Klärt, ob Glasfasernetze (inkl. Dark Fibre) unter die DORA-Definition von ICT-Services fallen. Die ESAs stellen klar: Glasfaser ist kein analoger Telefondienst und daher nicht ausgenommen; die Ausnahme gilt ausschließlich für klassische analoge Sprachdienste über das PSTN."
-    },
-    {
-      "id": "qa-024",
+      "id": "qa-010",
       "qa_id": "2025_7483",
       "titel": "Calculation of Idiosyncratic and Systematic Risk",
       "topic": "Supervisory reporting - COREP (incl. IP Losses)",
@@ -1275,46 +1074,38 @@
         "institut": [
           "SI",
           "LSI",
-          "SNCI"
+          "SNCI",
+          "Klein"
+        ],
+        "ansatz": [
+          "KSA",
+          "IRBA"
         ]
       },
       "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7483",
-      "beschreibung": "Klärt den Umfang der Berechnung für Zeilen 0230/0240 im COREP-Template C25 (CVA – idiosynkratisches und systematisches Risiko). Einzubeziehen sind ausschließlich Transaktionen im Scope der Eigenmittelanforderungen für CVA-Risiko; befreite Transaktionen sind auszuschließen."
+      "beschreibung": "Klärt den Umfang der Berechnung für Zeilen 0230/0240 im COREP-Template C25 (CVA – idiosynkratisches und systematisches Risiko). Einzubeziehen sind ausschließlich Transaktionen im Scope der Eigenmittelanforderungen für CVA-Risiko; befreite Transaktionen sind auszuschließen.",
+      "meldebereich": "corep"
     },
     {
-      "id": "qa-025",
+      "id": "qa-011",
       "qa_id": "2025_7473",
       "titel": "Threshold exemptions from deduction from Common Equity Tier 1 items – Reporting within CoRep C 07.00",
       "topic": "Supervisory reporting - COREP (incl. IP Losses)",
       "datum_veroeffentlichung": "2026-01-09",
       "relevanz": {
         "institut": [
-          "SI",
-          "LSI",
-          "SNCI"
+          "SI"
+        ],
+        "ansatz": [
+          "KSA",
+          "IRBA"
         ]
       },
       "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7473",
       "beschreibung": "Klärt, wo Handelsbuchtransaktionen, die gem. Art. 48(4) CRR mit 250% risikogewichtet werden, im COREP zu erfassen sind. Diese sind in Template C21.00 (Marktrisiko) zu melden, nicht in C07.00 (Kreditrisiko SA); Ausnahme bei Anwendung der Derogation gem. Art. 94 CRR."
     },
     {
-      "id": "qa-026",
-      "qa_id": "2025_7466",
-      "titel": "Public Authorities Exemption",
-      "topic": "Other DORA topics",
-      "datum_veroeffentlichung": "2026-02-06",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI",
-          "SNCI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7466",
-      "beschreibung": "Klärt, ob öffentliche Behörden, die ICT-Leistungen im Rahmen staatlicher Aufgaben erbringen, als ICT-Drittdienstleister unter DORA einzustufen sind. Die ESAs verneinen: Erwägungsgrund 63 gilt allgemein für alle öffentlichen Behörden bei staatlichen Tätigkeiten; Art. 30.2 DORA findet keine Anwendung."
-    },
-    {
-      "id": "qa-027",
+      "id": "qa-012",
       "qa_id": "2025_7293",
       "titel": "Requirements for the purpose of treating exposures secured by mortgages on immovable property as duly secured under CRR Article 124(2)",
       "topic": "Credit risk",
@@ -1323,14 +1114,19 @@
         "institut": [
           "SI",
           "LSI",
-          "SNCI"
+          "SNCI",
+          "Klein"
+        ],
+        "ansatz": [
+          "KSA"
         ]
       },
       "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7293",
-      "beschreibung": "Klärt, ob eine vom Institut selbst abgeschlossene Portfolio-Versicherung gegen Schäden an Immobiliensicherheiten die Anforderungen von Art. 208(5) CRR erfüllt. Die EU-Kommission bejaht: Art. 208(5) schreibt nicht vor, wer die Versicherung abschließt; Portfolio-Lösungen des Instituts sind zulässig, sofern Überwachungsverfahren vorhanden sind."
+      "beschreibung": "Klärt, ob eine vom Institut selbst abgeschlossene Portfolio-Versicherung gegen Schäden an Immobiliensicherheiten die Anforderungen von Art. 208(5) CRR erfüllt. Die EU-Kommission bejaht: Art. 208(5) schreibt nicht vor, wer die Versicherung abschließt; Portfolio-Lösungen des Instituts sind zulässig, sofern Überwachungsverfahren vorhanden sind.",
+      "meldebereich": "corep"
     },
     {
-      "id": "qa-028",
+      "id": "qa-013",
       "qa_id": "2024_7220",
       "titel": "Use of credit assessments by ECAIs not in scope of Regulation (EC) No 1060/2009",
       "topic": "Credit risk",
@@ -1339,56 +1135,16 @@
         "institut": [
           "SI",
           "LSI",
-          "SNCI"
+          "SNCI",
+          "Klein"
+        ],
+        "ansatz": [
+          "KSA"
         ]
       },
       "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2024_7220",
-      "beschreibung": "Klärt, ob nicht-öffentliche (private) Ratings von ECAIs für die Risikogewichtung im Kreditrisiko-Standardansatz verwendet werden dürfen. Die EBA verneint: Art. 135(1) CRR erfordert öffentlich zugängliche oder per Abo verbreitete Ratings; private Ratings von ECAIs sind unzulässig."
-    },
-    {
-      "id": "qa-029",
-      "qa_id": "2024_7168",
-      "titel": "Passporting procedure for CIs and EMIs issuing tokens under MiCAR",
-      "topic": "Other MiCAR topics",
-      "datum_veroeffentlichung": "2026-05-08",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2024_7168",
-      "beschreibung": "Klärt, ob bestehende Passporting-Verfahren unter CRD/E-Geld-Richtlinie für grenzüberschreitende ART/EMT-Ausgabe durch Kreditinstitute und E-Geld-Institute gelten. Die EU-Kommission bejaht: Art. 146 MiCAR erweitert Anhang I der CRD; für E-Geld-Institute gilt Art. 3(4) der E-Geld-Richtlinie."
-    },
-    {
-      "id": "qa-030",
-      "qa_id": "2024_7166",
-      "titel": "Publication of white papers",
-      "topic": "Authorisation of issuers of ARTs and EMTs (MiCAR)",
-      "datum_veroeffentlichung": "2026-05-08",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2024_7166",
-      "beschreibung": "Klärt, ob die Veröffentlichungspflicht für White Papers nach Art. 28 MiCAR auch für von der Zulassungspflicht ausgenommene Emittenten (Art. 16(2)) gilt. Die EU-Kommission bejaht: Auch ausgenommene ART-Emittenten müssen ihr White Paper gemäß Art. 28 MiCAR öffentlich zugänglich machen."
-    },
-    {
-      "id": "qa-031",
-      "qa_id": "2024_7084",
-      "titel": "Qualification of crypto-asset service in case of exchange of electronic money tokens for other crypto-assets",
-      "topic": "Scope of MiCAR",
-      "datum_veroeffentlichung": "2026-05-08",
-      "relevanz": {
-        "institut": [
-          "SI",
-          "LSI"
-        ]
-      },
-      "url": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2024_7084",
-      "beschreibung": "Klärt, ob der Tausch von E-Geld-Token gegen andere Krypto-Assets als 'Krypto gegen Krypto' oder 'Geldmittel gegen Krypto' einzustufen ist. Die EU-Kommission stellt klar: E-Geld-Token gelten zwar als Geldmittel, sind aber für MiCAR-Zwecke als Krypto-Assets zu behandeln."
+      "beschreibung": "Klärt, ob nicht-öffentliche (private) Ratings von ECAIs für die Risikogewichtung im Kreditrisiko-Standardansatz verwendet werden dürfen. Die EBA verneint: Art. 135(1) CRR erfordert öffentlich zugängliche oder per Abo verbreitete Ratings; private Ratings von ECAIs sind unzulässig.",
+      "meldebereich": "corep"
     }
   ]
 }
